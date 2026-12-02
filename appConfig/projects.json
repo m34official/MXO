@@ -485,6 +485,94 @@
       "commentsEnabled": true,
       "createdAt": "2026-11-17",
       "updatedAt": "2026-11-17"
+    },
+    {
+      "id": "maliha-parvin-mukta-optimum-book",
+      "title": "Maliha Parvin Mukta - Optimum Book",
+      "category": "video",
+      "description": "",
+      "intro": null,
+      "tagline": "Gynaecology Question Solve",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_t.png",
+      "breakdowns": [
+        {
+          "id": "",
+          "title": "Flow",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_4.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "adobe-after-effects-2021",
+        "saber-by-video-copilot",
+        "textyle-studio",
+        "move-anchor-point-4",
+        "videocopilot-fx-console",
+        "aescripts-flow"
+      ],
+      "fontIds": [
+        "poppins",
+        "montserrat",
+        "oswald"
+      ],
+      "tags": [
+        "green screen",
+        "publication",
+        "education"
+      ],
+      "keywords": [],
+      "dominantColors": [],
+      "previewImages": [],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 119,
+        "resolution": "FHD 1920",
+        "editingSoftware": "aem",
+        "formats": [
+          ".mp4"
+        ]
+      },
+      "translations": {},
+      "client": "Banglamed",
+      "year": 2025,
+      "license": "",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": false,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": null,
+      "sourceUrl": "https://www.facebook.com/reel/1499911498180519",
+      "altText": "📖 𝗢𝗽𝘁𝗶𝗺𝘂𝗺 𝐎𝐛𝐬 & 𝐆𝐲𝐧𝐚𝐞 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻 𝗦𝗼𝗹𝘃𝗲 (3rd Edition)\r\n✒️ Author: 𝘿𝙧. 𝙈𝙖𝙡𝙞𝙝𝙖 𝙋𝙖𝙧𝙫𝙞𝙣 𝙈𝙪𝙠𝙩𝙖\r\n📖 Published By: Banglamed Publication \r\n𝑬𝒙𝒄𝒍𝒖𝒔𝒊𝒗𝒆 𝑭𝒆𝒂𝒕𝒖𝒓𝒆𝒔:-\r\n1. MS last 17 years and FCPS last 17 years total 34 session question solve.\r\n2. Updated (January-2026) year question solve for both MS and FCPS Obstetrics & Gynecology.\r\n3. Chapter based question solve.\r\n4. Effective for revision in short time\r\n5. Effective for MS, FCPS, MCPS, Diploma final exam.\r\n6. Enriched with explanations and references.\r\n7. References are taken from recent edition of book and guideline.\r\n🏷️ Arias's High-risk pregnancy.\r\n🏷️ DC Dutta Gynaecology 9th Edition.\r\n🏷️ Current Obstetrics and Gynaecology.\r\n🏷️ OGSB guideline. Labour room protocol.\r\n🏷️ NICE guideline, RCOG guideline. TOG article.\r\n🛒অর্ডার করতে ভিজিট করুনঃ https://banglamed.net/view-details/623\r\n☑️বইটি আমাদের Bayanno MediMart বুকশপ থেকেও নিতে পারবেন।\r\n☎ যে কোন তথ্যের জন্য যোগাযোগ করুন: 01404-432517 নাম্বারে। (সকাল ১০টা থেকে রাত ০৮টা পর্যন্ত)",
+      "metaDescription": null,
+      "subcategory": "",
+      "style": "",
+      "mood": "",
+      "industry": "",
+      "ogImage": null,
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
     }
   ]
 }
