@@ -22,6 +22,7 @@
       "url": "mailto:merajxo@gmail.com"
     }
   ],
+  "showLanding": false,
   "name": "MD Meraju Islam",
   "tagline": "Motion designer · Graphic artist · Automation developer",
   "email": "merajxo@gmail.com",
@@ -40,12 +41,11 @@
   "showEffects": true,
   "showSoftware": true,
   "showMusic": true,
-  "showLanding": false,
   "showAbout": true,
   "showBlog": false,
   "showTestimonials": false,
   "showSkills": false,
-  "maintenanceMode": false,
+  "maintenanceMode": true,
   "themeColor": "#0A84FF",
   "backgroundColor": "#000000",
   "defaultLanguage": "en"
