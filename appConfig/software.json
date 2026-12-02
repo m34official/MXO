@@ -409,6 +409,208 @@
       "config": [],
       "createdAt": "2026-11-12",
       "updatedAt": "2026-11-12"
+    },
+    {
+      "id": "adobe-after-effects-2021",
+      "name": "Adobe After Effects 2021",
+      "category": "app",
+      "type": "Video Editing",
+      "version": "18.4.1.4",
+      "author": "",
+      "tagline": "",
+      "description": "Adobe After Effects 2021 is an impressive and advanced visual effects software package designed to create stunning visual effects for post-production in film-making, TV shows and web. It is a powerful and comprehensive utility which comes loaded with a wide range of creative tools for compositing, animation, effects, and more.It is an ideal tool for movie, TV, and audiovisual professionals to create animations, apply all sorts of effects to moving images or work on all three dimensions of their videos.Its powerful tools and effects will ensure that the video output is high-quality and polished.Adobe After Effects has got a simple and user-friendly interface with self-explaining and familiar options that can be operated by beginners and pros alike.",
+      "icon": "https://media.getintopc.com/2021/03/Adobe-After-Effects-2021-Free-Download-GetintoPC.com_-140x140.jpg",
+      "thumbnail": "https://media.getintopc.com/2021/03/Adobe-After-Effects-2021-Free-Download-GetintoPC.com_-768x403.jpg",
+      "platforms": [
+        "windows"
+      ],
+      "tags": [
+        "adobe",
+        "after effects",
+        "ae",
+        "after effects 2021",
+        "after effects 21",
+        "after effects cc 2021",
+        "after effects cc 21"
+      ],
+      "license": "",
+      "price": "",
+      "featured": false,
+      "website": "https://getintopc.com/softwares/graphic-design/adobe-after-effects-2021-free-download-1218220/",
+      "downloadUrl": "",
+      "downloads": [],
+      "sourceUrl": "",
+      "requirements": [
+        "Operating System: Windows 10",
+        "RAM: 16 GB",
+        "Hard Disk: 3 GB",
+        "Processor: Intel Core2 Duo or AMD Phenom II processor",
+        "Display: 1280×1080 resolution"
+      ],
+      "setup": [
+        {
+          "title": "One click install",
+          "description": "Run the \"Setup.exe\" :)",
+          "code": null
+        }
+      ],
+      "config": [],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "saber-by-video-copilot",
+      "name": "Saber",
+      "category": "plugin",
+      "type": "",
+      "version": "",
+      "author": "Video Copilot",
+      "tagline": "Create Energy Beams, Lightsabers, Lasers, Portals, Neon Lights, Electric, Haze & more",
+      "description": "Our sweet new energy plug-in is available right now for free! Check out the tutorial and start downloading! Staying up for two days straight is not ideal but happy to have it up!",
+      "icon": "https://d3jddrml5mymee.cloudfront.net/assets/public/images/v7/template/header-logo.jpg",
+      "thumbnail": "https://intro-hd.net/wp-content/uploads/2024/11/Videohive-Antique-Bronge-Logo-Reveal.jpg",
+      "platforms": [],
+      "tags": [
+        "video copilot",
+        "saber",
+        "light effect",
+        "edge glow"
+      ],
+      "license": "",
+      "price": "Free",
+      "featured": false,
+      "website": "https://www.videocopilot.net/blog/2016/03/new-plug-in-saber-now-available-100-free",
+      "downloadUrl": "https://videocopilot.net/dl/zu2TeXAuyz",
+      "downloads": [],
+      "sourceUrl": "",
+      "requirements": [],
+      "setup": [
+        {
+          "title": "One click install",
+          "description": "Just run the executive, it will automatically identify installed version of AE.",
+          "code": null
+        }
+      ],
+      "config": [],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "textyle-studio",
+      "name": "Textyle Studio",
+      "category": "plugin",
+      "type": "Extension/Plugin",
+      "version": "1.4.13",
+      "author": "Aescripts",
+      "tagline": "Animate text with an easy to use interface that includes many presets and styles",
+      "description": "Streamline Your Workflow and Boost Your Creativity with a Full Assistant for Text Animation and Style Creation in After Effects. Simple and easy to use!",
+      "icon": "https://i.pinimg.com/736x/0a/66/c7/0a66c7f791c07c63ee329088e7049fd0.jpg",
+      "thumbnail": "https://aescripts.com/media/author/author_media/motiondesk/products/2-in_out_anim.gif",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "tags": [
+        "textyle studio",
+        "text animation",
+        "animated text"
+      ],
+      "license": "",
+      "price": "",
+      "featured": false,
+      "website": "https://aescripts.com/textyle-studio/?srsltid=AY6E960s0PxgqSH67tgsCMoXB_EJYR5q0DeIpFm14HDrkeCxBCEKHS0-",
+      "downloadUrl": "",
+      "downloads": [
+        {
+          "label": "UserDrive",
+          "url": "https://usersdrive.com/z9ui7mgr98cz.html"
+        }
+      ],
+      "sourceUrl": "",
+      "requirements": [],
+      "setup": [],
+      "config": [],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "move-anchor-point-4",
+      "name": "Move Anchor Point 4",
+      "category": "plugin",
+      "type": "",
+      "version": "4",
+      "author": "aescripts",
+      "tagline": "Instantly and precisely move anchor points anywhere without moving the layer",
+      "description": "",
+      "icon": "https://aescripts.com/media/author/author_media/batchframe/products/block_08.png",
+      "thumbnail": "https://aescripts.com/media/catalog/product/cache/41c48f3ef0b52a38561130ac3096262e/M/A/MAP4-HD.jpg",
+      "platforms": [
+        "windows"
+      ],
+      "tags": [
+        "layers",
+        "automation",
+        "design tools",
+        "alignment",
+        "alignment/distribution"
+      ],
+      "license": "",
+      "price": "",
+      "featured": false,
+      "website": "https://aescripts.com/move-anchor-point/",
+      "downloadUrl": "",
+      "downloads": [
+        {
+          "label": "UserDrive",
+          "url": "https://usersdrive.com/elf4e99s3euo.html"
+        }
+      ],
+      "sourceUrl": "",
+      "requirements": [],
+      "setup": [],
+      "config": [],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "videocopilot-fx-console",
+      "name": "VideoCopilot FX Console",
+      "category": "plugin",
+      "type": "PLUGIN For After Effects",
+      "version": "1.0.7",
+      "author": "VideoCopilot",
+      "tagline": "Professional Effects Workflow Tool for Adobe After Effects",
+      "description": "FX Console is a practical addition to any After Effects workspace. Whether you are creating cinematic titles, animated graphics, promotional videos, compositing projects, or complex visual effects, it helps make everyday editing tasks faster and more organized.",
+      "icon": "https://intro-hd.net/wp-content/uploads/2026/11/VideoCopilot-FXConsole-304x187.jpg",
+      "thumbnail": "https://www.videocopilot.net/blog/wp-content/uploads/2018/04/Animation.gif",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "tags": [
+        "fx console",
+        "ae plugins",
+        "videocopilot"
+      ],
+      "license": "",
+      "price": "",
+      "featured": false,
+      "website": "https://www.videocopilot.net/blog/2018/05/fx-console-updated-to-v1-0-3",
+      "downloadUrl": "https://videocopilot.net/dl/saxT2sTajE",
+      "downloads": [
+        {
+          "label": "Mac",
+          "url": "https://videocopilot.net/dl/saxT2sTajf"
+        }
+      ],
+      "sourceUrl": "",
+      "requirements": [
+        "Adobe After Effects CC and above"
+      ],
+      "setup": [],
+      "config": [],
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-02"
     }
   ]
 }
