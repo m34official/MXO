@@ -45,7 +45,7 @@
   "showBlog": false,
   "showTestimonials": false,
   "showSkills": false,
-  "maintenanceMode": true,
+  "maintenanceMode": false,
   "themeColor": "#0A84FF",
   "backgroundColor": "#000000",
   "defaultLanguage": "en"
