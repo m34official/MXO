@@ -62,12 +62,12 @@
       "license": "free",
       "isFree": true,
       "isEmbedded": false,
-      "previewUrl": "https://st.1001fonts.net/img/illustrations/m/o/montserrat-font-9-large.avif",
+      "previewUrl": "https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2018/11/Montserrat-2.png?w=780&ssl=1",
       "releaseYear": "2017",
       "notes": "The old posters and signs in the traditional Montserrat neighborhood of Buenos Aires inspired Julieta Ulanovsky to design this typeface and rescue the beauty of urban typography that emerged in the first half of the twentieth century. As urban development changes that place, it will never return to its original form and loses forever the designs that are so special and unique. The letters that inspired this project have work, dedication, care, color, contrast, light and life, day and night! These are the types that make the city look so beautiful. The Montserrat Project began with the idea to rescue what is in Montserrat and set it free under a libre license, the SIL Open Font License.\n\nThis is the normal family, and it has two sister families so far, Alternates and Subrayada. Many of the letterforms are special in the Alternates family, while 'Subrayada' means 'Underlined' in Spanish and celebrates a special style of underline that is integrated into the letterforms found in the Montserrat neighborhood.\n\nUpdated November 2017: The family was redrawn by Jacques Le Bailly at Baron von Fonthausen over the summer, and the full set of weights were adjusted to make the Regular lighter and better for use in longer texts. In fall, Julieta Ulanovsky, Sol Matas, and Juan Pablo del Peral, led the development of Cyrillic support, with consultation with Carolina Giovagnoli, Maria Doreuli, and Alexei Vanyashin.\n\nThe Montserrat project is led by Julieta Ulanovsky, a type designer based in Buenos Aires, Argentina. To contribute, see github.com/JulietaUla/Montserrat",
       "tags": [],
       "createdAt": "2026-11-11",
-      "updatedAt": "2026-11-11"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "cinzel",
@@ -99,7 +99,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Inter.svg",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["inter", "ui", "sans-serif", "screen"],
+      "tags": [
+        "inter",
+        "ui",
+        "sans-serif",
+        "screen"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -113,12 +118,17 @@
       "license": "OFL",
       "isFree": true,
       "isEmbedded": false,
-      "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Roboto.svg",
+      "previewUrl": "https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2018/06/roboto-img-4.png?w=780&ssl=1",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["roboto", "ui", "android", "sans-serif"],
+      "tags": [
+        "roboto",
+        "ui",
+        "android",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "open-sans",
@@ -133,7 +143,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Open_Sans.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["open sans", "ui", "sans-serif", "humanist"],
+      "tags": [
+        "open sans",
+        "ui",
+        "sans-serif",
+        "humanist"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -150,7 +165,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Lato.svg",
       "releaseYear": "2010",
       "notes": null,
-      "tags": ["lato", "sans-serif", "humanist"],
+      "tags": [
+        "lato",
+        "sans-serif",
+        "humanist"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -167,7 +186,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Raleway.svg",
       "releaseYear": "2012",
       "notes": null,
-      "tags": ["raleway", "geometric", "sans-serif", "elegant"],
+      "tags": [
+        "raleway",
+        "geometric",
+        "sans-serif",
+        "elegant"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -184,7 +208,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Playfair_Display.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["playfair", "serif", "display", "editorial"],
+      "tags": [
+        "playfair",
+        "serif",
+        "display",
+        "editorial"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -201,7 +230,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Merriweather.svg",
       "releaseYear": "2013",
       "notes": null,
-      "tags": ["merriweather", "serif", "readable", "body"],
+      "tags": [
+        "merriweather",
+        "serif",
+        "readable",
+        "body"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -215,12 +249,17 @@
       "license": "OFL",
       "isFree": true,
       "isEmbedded": false,
-      "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Oswald.svg",
+      "previewUrl": "https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2018/11/oswald-1.png?w=780&ssl=1",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["oswald", "condensed", "sans-serif", "headline"],
+      "tags": [
+        "oswald",
+        "condensed",
+        "sans-serif",
+        "headline"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "sourcesans3",
@@ -235,7 +274,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Source_Sans_3.svg",
       "releaseYear": "2012",
       "notes": null,
-      "tags": ["source sans", "adobe", "ui", "sans-serif"],
+      "tags": [
+        "source sans",
+        "adobe",
+        "ui",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -252,7 +296,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Source_Serif_4.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["source serif", "adobe", "serif", "readable"],
+      "tags": [
+        "source serif",
+        "adobe",
+        "serif",
+        "readable"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -269,7 +318,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Source_Code_Pro.svg",
       "releaseYear": "2012",
       "notes": null,
-      "tags": ["source code pro", "monospace", "code", "adobe"],
+      "tags": [
+        "source code pro",
+        "monospace",
+        "code",
+        "adobe"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -286,7 +340,12 @@
       "previewUrl": "https://www.jetbrains.com/lp/wp-content/uploads/2019/09/jbmono_banner.png",
       "releaseYear": "2020",
       "notes": null,
-      "tags": ["jetbrains mono", "monospace", "code", "ligatures"],
+      "tags": [
+        "jetbrains mono",
+        "monospace",
+        "code",
+        "ligatures"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -303,7 +362,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Fira_Code.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["fira code", "monospace", "code", "ligatures"],
+      "tags": [
+        "fira code",
+        "monospace",
+        "code",
+        "ligatures"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -320,7 +384,12 @@
       "previewUrl": "https://www.ibm.com/design/language/static/plex-sans.png",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["ibm plex", "ibm", "sans-serif", "corporate"],
+      "tags": [
+        "ibm plex",
+        "ibm",
+        "sans-serif",
+        "corporate"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -337,7 +406,12 @@
       "previewUrl": "https://www.ibm.com/design/language/static/plex-mono.png",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["ibm plex mono", "monospace", "code", "ibm"],
+      "tags": [
+        "ibm plex mono",
+        "monospace",
+        "code",
+        "ibm"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -354,7 +428,11 @@
       "previewUrl": "https://www.ibm.com/design/language/static/plex-serif.png",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["ibm plex serif", "serif", "ibm"],
+      "tags": [
+        "ibm plex serif",
+        "serif",
+        "ibm"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -368,12 +446,18 @@
       "license": "OFL",
       "isFree": true,
       "isEmbedded": false,
-      "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Bebas_Neue.svg",
+      "previewUrl": "https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2018/06/bebas_neue.png?resize=800%2C400&ssl=1",
       "releaseYear": "2010",
       "notes": null,
-      "tags": ["bebas neue", "display", "condensed", "uppercase", "headline"],
+      "tags": [
+        "bebas neue",
+        "display",
+        "condensed",
+        "uppercase",
+        "headline"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "anton",
@@ -388,7 +472,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Anton.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["anton", "display", "condensed", "heavy", "poster"],
+      "tags": [
+        "anton",
+        "display",
+        "condensed",
+        "heavy",
+        "poster"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -405,7 +495,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Archivo.svg",
       "releaseYear": "2018",
       "notes": null,
-      "tags": ["archivo", "grotesque", "sans-serif", "headline"],
+      "tags": [
+        "archivo",
+        "grotesque",
+        "sans-serif",
+        "headline"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -422,7 +517,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Archivo_Black.svg",
       "releaseYear": "2018",
       "notes": null,
-      "tags": ["archivo black", "display", "heavy", "poster"],
+      "tags": [
+        "archivo black",
+        "display",
+        "heavy",
+        "poster"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -439,7 +539,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Work_Sans.svg",
       "releaseYear": "2016",
       "notes": null,
-      "tags": ["work sans", "grotesque", "sans-serif"],
+      "tags": [
+        "work sans",
+        "grotesque",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -453,12 +557,17 @@
       "license": "OFL",
       "isFree": true,
       "isEmbedded": false,
-      "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Manrope.svg",
+      "previewUrl": "https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2019/02/Manrope-Font.jpg?resize=1400%2C1100&ssl=1",
       "releaseYear": "2018",
       "notes": null,
-      "tags": ["manrope", "geometric", "sans-serif", "modern"],
+      "tags": [
+        "manrope",
+        "geometric",
+        "sans-serif",
+        "modern"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "space-grotesk",
@@ -470,12 +579,17 @@
       "license": "OFL",
       "isFree": true,
       "isEmbedded": false,
-      "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Space_Grotesk.svg",
+      "previewUrl": "https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2024/12/Residenz-Grotesk-Font-Family.jpg?w=780&ssl=1",
       "releaseYear": "2018",
       "notes": null,
-      "tags": ["space grotesk", "geometric", "sans-serif", "tech"],
+      "tags": [
+        "space grotesk",
+        "geometric",
+        "sans-serif",
+        "tech"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "space-mono",
@@ -490,7 +604,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Space_Mono.svg",
       "releaseYear": "2016",
       "notes": null,
-      "tags": ["space mono", "monospace", "code", "tech"],
+      "tags": [
+        "space mono",
+        "monospace",
+        "code",
+        "tech"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -507,7 +626,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/DM_Sans.svg",
       "releaseYear": "2019",
       "notes": null,
-      "tags": ["dm sans", "geometric", "sans-serif", "ui"],
+      "tags": [
+        "dm sans",
+        "geometric",
+        "sans-serif",
+        "ui"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -524,7 +648,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/DM_Serif_Display.svg",
       "releaseYear": "2019",
       "notes": null,
-      "tags": ["dm serif", "serif", "display", "elegant"],
+      "tags": [
+        "dm serif",
+        "serif",
+        "display",
+        "elegant"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -541,7 +670,11 @@
       "previewUrl": "https://www.ibm.com/design/language/static/plex-sans-condensed.png",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["ibm plex", "condensed", "sans-serif"],
+      "tags": [
+        "ibm plex",
+        "condensed",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -558,7 +691,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Cormorant.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["cormorant", "serif", "display", "elegant"],
+      "tags": [
+        "cormorant",
+        "serif",
+        "display",
+        "elegant"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -575,7 +713,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Lora.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["lora", "serif", "readable", "body"],
+      "tags": [
+        "lora",
+        "serif",
+        "readable",
+        "body"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -589,12 +732,17 @@
       "license": "OFL",
       "isFree": true,
       "isEmbedded": false,
-      "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Nunito.svg",
+      "previewUrl": "https://i0.wp.com/www.dafontfree.io/wp-content/uploads/2018/11/nunito-sans-1.png?w=780&ssl=1",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["nunito", "rounded", "sans-serif", "friendly"],
+      "tags": [
+        "nunito",
+        "rounded",
+        "sans-serif",
+        "friendly"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "quicksand",
@@ -609,7 +757,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Quicksand.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["quicksand", "rounded", "geometric", "sans-serif"],
+      "tags": [
+        "quicksand",
+        "rounded",
+        "geometric",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -626,7 +779,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Comfortaa.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["comfortaa", "rounded", "geometric", "display"],
+      "tags": [
+        "comfortaa",
+        "rounded",
+        "geometric",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -643,7 +801,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Caveat.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["caveat", "handwriting", "script", "casual"],
+      "tags": [
+        "caveat",
+        "handwriting",
+        "script",
+        "casual"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -660,7 +823,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Pacifico.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["pacifico", "script", "brush", "display"],
+      "tags": [
+        "pacifico",
+        "script",
+        "brush",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -677,7 +845,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Dancing_Script.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["dancing script", "script", "handwriting"],
+      "tags": [
+        "dancing script",
+        "script",
+        "handwriting"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -694,7 +866,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Satisfy.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["satisfy", "script", "brush", "handwriting"],
+      "tags": [
+        "satisfy",
+        "script",
+        "brush",
+        "handwriting"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -711,7 +888,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Indie_Flower.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["indie flower", "handwriting", "casual", "marker"],
+      "tags": [
+        "indie flower",
+        "handwriting",
+        "casual",
+        "marker"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -728,7 +910,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Permanent_Marker.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["permanent marker", "marker", "handwriting", "display"],
+      "tags": [
+        "permanent marker",
+        "marker",
+        "handwriting",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -745,7 +932,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Shadows_Into_Light.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["shadows into light", "handwriting", "marker", "casual"],
+      "tags": [
+        "shadows into light",
+        "handwriting",
+        "marker",
+        "casual"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -762,7 +954,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Press_Start_2P.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["press start 2p", "pixel", "retro", "8-bit", "display"],
+      "tags": [
+        "press start 2p",
+        "pixel",
+        "retro",
+        "8-bit",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -779,7 +977,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/VT323.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["vt323", "monospace", "terminal", "retro"],
+      "tags": [
+        "vt323",
+        "monospace",
+        "terminal",
+        "retro"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -796,7 +999,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Major_Mono_Display.svg",
       "releaseYear": "2019",
       "notes": null,
-      "tags": ["major mono display", "monospace", "display", "geometric"],
+      "tags": [
+        "major mono display",
+        "monospace",
+        "display",
+        "geometric"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -813,7 +1021,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Abril_Fatface.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["abril fatface", "display", "serif", "poster", "heavy"],
+      "tags": [
+        "abril fatface",
+        "display",
+        "serif",
+        "poster",
+        "heavy"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -830,7 +1044,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Yeseva_One.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["yeseva one", "display", "serif", "elegant"],
+      "tags": [
+        "yeseva one",
+        "display",
+        "serif",
+        "elegant"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -847,7 +1066,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Playball.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["playball", "script", "display", "vintage"],
+      "tags": [
+        "playball",
+        "script",
+        "display",
+        "vintage"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -864,7 +1088,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Lobster.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["lobster", "script", "display", "brush"],
+      "tags": [
+        "lobster",
+        "script",
+        "display",
+        "brush"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -881,7 +1110,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Lobster_Two.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["lobster two", "script", "display", "brush"],
+      "tags": [
+        "lobster two",
+        "script",
+        "display",
+        "brush"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -898,7 +1132,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Righteous.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["righteous", "display", "geometric", "sans-serif"],
+      "tags": [
+        "righteous",
+        "display",
+        "geometric",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -915,7 +1154,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Kalam.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["kalam", "handwriting", "casual", "devanagari"],
+      "tags": [
+        "kalam",
+        "handwriting",
+        "casual",
+        "devanagari"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -932,7 +1176,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Hind_Siliguri.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["hind siliguri", "bengali", "bangla", "sans-serif"],
+      "tags": [
+        "hind siliguri",
+        "bengali",
+        "bangla",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -949,7 +1198,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Noto_Sans_Bengali.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["noto sans bengali", "bengali", "bangla", "sans-serif"],
+      "tags": [
+        "noto sans bengali",
+        "bengali",
+        "bangla",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -966,7 +1220,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Noto_Serif_Bengali.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["noto serif bengali", "bengali", "bangla", "serif"],
+      "tags": [
+        "noto serif bengali",
+        "bengali",
+        "bangla",
+        "serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -983,7 +1242,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Atma.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["atma", "bengali", "bangla", "display"],
+      "tags": [
+        "atma",
+        "bengali",
+        "bangla",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1000,7 +1264,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Galada.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["galada", "bengali", "bangla", "script", "display"],
+      "tags": [
+        "galada",
+        "bengali",
+        "bangla",
+        "script",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1017,7 +1287,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Baloo_Da_2.svg",
       "releaseYear": "2019",
       "notes": null,
-      "tags": ["baloo da 2", "bengali", "bangla", "rounded", "display"],
+      "tags": [
+        "baloo da 2",
+        "bengali",
+        "bangla",
+        "rounded",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1034,7 +1310,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Tiro_Devanagari_Sans.svg",
       "releaseYear": "2020",
       "notes": null,
-      "tags": ["tiro devanagari sans", "devanagari", "sans-serif"],
+      "tags": [
+        "tiro devanagari sans",
+        "devanagari",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1051,7 +1331,13 @@
       "previewUrl": "https://kxxt.github.io/mukti/preview.png",
       "releaseYear": "2022",
       "notes": null,
-      "tags": ["mukti", "bengali", "bangla", "monospace", "code"],
+      "tags": [
+        "mukti",
+        "bengali",
+        "bangla",
+        "monospace",
+        "code"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1065,12 +1351,18 @@
       "license": "commercial",
       "isFree": false,
       "isEmbedded": false,
-      "previewUrl": "https://klim.co.nz/assets/Uploads/Tiempos-Headline-_211006-084536.png",
+      "previewUrl": "https://i0.wp.com/befonts.com/wp-content/uploads/2024/05/Tiempos-Font-1-BF66457a58d41c2.jpg?fit=638%2C402&ssl=1",
       "releaseYear": "2010",
       "notes": null,
-      "tags": ["tiempos", "klim", "serif", "display", "editorial"],
+      "tags": [
+        "tiempos",
+        "klim",
+        "serif",
+        "display",
+        "editorial"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "tiempos-text",
@@ -1082,12 +1374,18 @@
       "license": "commercial",
       "isFree": false,
       "isEmbedded": false,
-      "previewUrl": "https://klim.co.nz/assets/Uploads/Tiempos-Text-_200706-093347.png",
+      "previewUrl": "https://i0.wp.com/befonts.com/wp-content/uploads/2024/05/Tiempos-Font-1-BF66457a58d41c2.jpg?fit=638%2C402&ssl=1",
       "releaseYear": "2010",
       "notes": null,
-      "tags": ["tiempos text", "klim", "serif", "body", "editorial"],
+      "tags": [
+        "tiempos text",
+        "klim",
+        "serif",
+        "body",
+        "editorial"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "suisse",
@@ -1099,12 +1397,17 @@
       "license": "commercial",
       "isFree": false,
       "isEmbedded": false,
-      "previewUrl": "https://www.swisstype.com/assets/suisse-intl-cover.png",
+      "previewUrl": "https://i0.wp.com/befonts.com/wp-content/uploads/2025/12/Suisse-Font-Family-.jpg?resize=858%2C572&ssl=1",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["suisse", "swiss type", "neo-grotesque", "sans-serif"],
+      "tags": [
+        "suisse",
+        "swiss type",
+        "neo-grotesque",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
-      "updatedAt": "2026-11-16"
+      "updatedAt": "2026-12-02"
     },
     {
       "id": "neue-haas-grotesk",
@@ -1119,7 +1422,12 @@
       "previewUrl": "https://a.adsttc.com/media/img/font/neue-haas-grotesk.png",
       "releaseYear": "1957",
       "notes": null,
-      "tags": ["neue haas grotesk", "adobe", "neo-grotesque", "helvetica"],
+      "tags": [
+        "neue haas grotesk",
+        "adobe",
+        "neo-grotesque",
+        "helvetica"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1136,7 +1444,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Fraunces.svg",
       "releaseYear": "2020",
       "notes": null,
-      "tags": ["fraunces", "serif", "display", "variable", "old-style"],
+      "tags": [
+        "fraunces",
+        "serif",
+        "display",
+        "variable",
+        "old-style"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1153,7 +1467,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/cabinet-grotesk/preview-cabinet-grotesk.png",
       "releaseYear": "2020",
       "notes": null,
-      "tags": ["cabinet grotesk", "fontshare", "grotesque", "sans-serif"],
+      "tags": [
+        "cabinet grotesk",
+        "fontshare",
+        "grotesque",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1170,7 +1489,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/general-sans/preview-general-sans.png",
       "releaseYear": "2020",
       "notes": null,
-      "tags": ["general sans", "fontshare", "sans-serif", "modern"],
+      "tags": [
+        "general sans",
+        "fontshare",
+        "sans-serif",
+        "modern"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1187,7 +1511,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/clash-display/preview-clash-display.png",
       "releaseYear": "2021",
       "notes": null,
-      "tags": ["clash display", "fontshare", "display", "geometric"],
+      "tags": [
+        "clash display",
+        "fontshare",
+        "display",
+        "geometric"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1204,7 +1533,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/satoshi/preview-satoshi.png",
       "releaseYear": "2021",
       "notes": null,
-      "tags": ["satoshi", "fontshare", "geometric", "sans-serif"],
+      "tags": [
+        "satoshi",
+        "fontshare",
+        "geometric",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1221,7 +1555,13 @@
       "previewUrl": "https://www.fontshare.com/fonts/silk-serif/preview-silk-serif.png",
       "releaseYear": "2022",
       "notes": null,
-      "tags": ["silk serif", "fontshare", "serif", "elegant", "display"],
+      "tags": [
+        "silk serif",
+        "fontshare",
+        "serif",
+        "elegant",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1238,7 +1578,13 @@
       "previewUrl": "https://www.fontshare.com/fonts/boska/preview-boska.png",
       "releaseYear": "2022",
       "notes": null,
-      "tags": ["boska", "fontshare", "serif", "variable", "display"],
+      "tags": [
+        "boska",
+        "fontshare",
+        "serif",
+        "variable",
+        "display"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1255,7 +1601,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/supreme/preview-supreme.png",
       "releaseYear": "2022",
       "notes": null,
-      "tags": ["supreme", "fontshare", "grotesque", "sans-serif"],
+      "tags": [
+        "supreme",
+        "fontshare",
+        "grotesque",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1272,7 +1623,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/switzer/preview-switzer.png",
       "releaseYear": "2021",
       "notes": null,
-      "tags": ["switzer", "fontshare", "sans-serif", "neutral"],
+      "tags": [
+        "switzer",
+        "fontshare",
+        "sans-serif",
+        "neutral"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1289,7 +1645,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/author/preview-author.png",
       "releaseYear": "2022",
       "notes": null,
-      "tags": ["author", "fontshare", "serif", "variable"],
+      "tags": [
+        "author",
+        "fontshare",
+        "serif",
+        "variable"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1306,7 +1667,12 @@
       "previewUrl": "https://www.fontshare.com/fonts/panchang/preview-panchang.png",
       "releaseYear": "2022",
       "notes": null,
-      "tags": ["panchang", "fontshare", "devanagari", "sans-serif"],
+      "tags": [
+        "panchang",
+        "fontshare",
+        "devanagari",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1323,7 +1689,12 @@
       "previewUrl": "https://www.ibm.com/design/language/static/plex-mono.png",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["plex mono", "ibm", "monospace", "code"],
+      "tags": [
+        "plex mono",
+        "ibm",
+        "monospace",
+        "code"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1340,7 +1711,12 @@
       "previewUrl": "https://mir-s3-cdn-cf.behance.net/projects/max_808/2a85bb128740781.Y3JvcDExNTQxMjgmcDk1MmY4NzUtNDlmYi00NTc4LWE2OWMtYTQ3NjEwYzBhMTQ4.png",
       "releaseYear": "2022",
       "notes": null,
-      "tags": ["hoozie", "modern", "geometric", "sans-serif"],
+      "tags": [
+        "hoozie",
+        "modern",
+        "geometric",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1357,7 +1733,13 @@
       "previewUrl": "https://www.bertholdtypes.com/image/akzidenz-grotesk.png",
       "releaseYear": "1898",
       "notes": null,
-      "tags": ["akzidenz", "berthold", "grotesque", "sans-serif", "classic"],
+      "tags": [
+        "akzidenz",
+        "berthold",
+        "grotesque",
+        "sans-serif",
+        "classic"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1374,7 +1756,13 @@
       "previewUrl": "https://www.linotype.com/assets/portrait/univers-662.png",
       "releaseYear": "1957",
       "notes": null,
-      "tags": ["univers", "linotype", "neo-grotesque", "sans-serif", "classic"],
+      "tags": [
+        "univers",
+        "linotype",
+        "neo-grotesque",
+        "sans-serif",
+        "classic"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1391,7 +1779,13 @@
       "previewUrl": "https://www.urwtype.com/assets/futura-cover.png",
       "releaseYear": "1927",
       "notes": null,
-      "tags": ["futura", "geometric", "sans-serif", "classic", "bauhaus"],
+      "tags": [
+        "futura",
+        "geometric",
+        "sans-serif",
+        "classic",
+        "bauhaus"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1408,7 +1802,13 @@
       "previewUrl": "https://www.monotype.com/media/images/gill-sans-cover.png",
       "releaseYear": "1928",
       "notes": null,
-      "tags": ["gill sans", "monotype", "humanist", "sans-serif", "classic"],
+      "tags": [
+        "gill sans",
+        "monotype",
+        "humanist",
+        "sans-serif",
+        "classic"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1425,7 +1825,13 @@
       "previewUrl": "https://a.adsttc.com/media/img/font/adobe-caslon-pro.png",
       "releaseYear": "2002",
       "notes": null,
-      "tags": ["caslon", "adobe", "serif", "old-style", "classic"],
+      "tags": [
+        "caslon",
+        "adobe",
+        "serif",
+        "old-style",
+        "classic"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1442,7 +1848,13 @@
       "previewUrl": "https://a.adsttc.com/media/img/font/garamond-premier-pro.png",
       "releaseYear": "2005",
       "notes": null,
-      "tags": ["garamond", "adobe", "serif", "old-style", "classic"],
+      "tags": [
+        "garamond",
+        "adobe",
+        "serif",
+        "old-style",
+        "classic"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1459,7 +1871,12 @@
       "previewUrl": "https://www.monotype.com/media/images/helvetica-now-cover.png",
       "releaseYear": "2019",
       "notes": null,
-      "tags": ["helvetica", "monotype", "neo-grotesque", "sans-serif"],
+      "tags": [
+        "helvetica",
+        "monotype",
+        "neo-grotesque",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1476,7 +1893,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Marcellus.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["marcellus", "serif", "display", "classical"],
+      "tags": [
+        "marcellus",
+        "serif",
+        "display",
+        "classical"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1493,7 +1915,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Cormorant_Garamond.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["cormorant garamond", "serif", "elegant", "garamond"],
+      "tags": [
+        "cormorant garamond",
+        "serif",
+        "elegant",
+        "garamond"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1510,7 +1937,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Bitter.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["bitter", "slab", "serif", "readable", "web"],
+      "tags": [
+        "bitter",
+        "slab",
+        "serif",
+        "readable",
+        "web"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1527,7 +1960,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Roboto_Slab.svg",
       "releaseYear": "2013",
       "notes": null,
-      "tags": ["roboto slab", "slab", "serif", "modern"],
+      "tags": [
+        "roboto slab",
+        "slab",
+        "serif",
+        "modern"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1544,7 +1982,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Alegreya.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["alegreya", "serif", "readable", "literary"],
+      "tags": [
+        "alegreya",
+        "serif",
+        "readable",
+        "literary"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1561,7 +2004,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Crimson_Pro.svg",
       "releaseYear": "2018",
       "notes": null,
-      "tags": ["crimson pro", "serif", "readable", "old-style"],
+      "tags": [
+        "crimson pro",
+        "serif",
+        "readable",
+        "old-style"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1578,7 +2026,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Spectral.svg",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["spectral", "serif", "screen", "readable"],
+      "tags": [
+        "spectral",
+        "serif",
+        "screen",
+        "readable"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1595,7 +2048,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Exo_2.svg",
       "releaseYear": "2013",
       "notes": null,
-      "tags": ["exo 2", "geometric", "sans-serif", "tech"],
+      "tags": [
+        "exo 2",
+        "geometric",
+        "sans-serif",
+        "tech"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1612,7 +2070,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Orbitron.svg",
       "releaseYear": "2009",
       "notes": null,
-      "tags": ["orbitron", "futuristic", "display", "geometric", "tech"],
+      "tags": [
+        "orbitron",
+        "futuristic",
+        "display",
+        "geometric",
+        "tech"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1629,7 +2093,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Rajdhani.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["rajdhani", "condensed", "sans-serif", "devanagari", "tech"],
+      "tags": [
+        "rajdhani",
+        "condensed",
+        "sans-serif",
+        "devanagari",
+        "tech"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1646,7 +2116,13 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Teko.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["teko", "condensed", "sans-serif", "devanagari", "headline"],
+      "tags": [
+        "teko",
+        "condensed",
+        "sans-serif",
+        "devanagari",
+        "headline"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1663,7 +2139,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Mukta.svg",
       "releaseYear": "2016",
       "notes": null,
-      "tags": ["mukta", "devanagari", "sans-serif"],
+      "tags": [
+        "mukta",
+        "devanagari",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1680,7 +2160,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Fjalla_One.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["fjalla one", "condensed", "sans-serif", "headline"],
+      "tags": [
+        "fjalla one",
+        "condensed",
+        "sans-serif",
+        "headline"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1697,7 +2182,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Karla.svg",
       "releaseYear": "2012",
       "notes": null,
-      "tags": ["karla", "grotesque", "sans-serif", "body"],
+      "tags": [
+        "karla",
+        "grotesque",
+        "sans-serif",
+        "body"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1714,7 +2204,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Mulish.svg",
       "releaseYear": "2018",
       "notes": null,
-      "tags": ["mulish", "geometric", "sans-serif", "body"],
+      "tags": [
+        "mulish",
+        "geometric",
+        "sans-serif",
+        "body"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1731,7 +2226,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Barlow.svg",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["barlow", "grotesque", "sans-serif", "geometric"],
+      "tags": [
+        "barlow",
+        "grotesque",
+        "sans-serif",
+        "geometric"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1748,7 +2248,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Barlow_Condensed.svg",
       "releaseYear": "2017",
       "notes": null,
-      "tags": ["barlow condensed", "condensed", "sans-serif", "headline"],
+      "tags": [
+        "barlow condensed",
+        "condensed",
+        "sans-serif",
+        "headline"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1765,7 +2270,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Oxygen.svg",
       "releaseYear": "2012",
       "notes": null,
-      "tags": ["oxygen", "geometric", "sans-serif", "css"],
+      "tags": [
+        "oxygen",
+        "geometric",
+        "sans-serif",
+        "css"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1782,7 +2292,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Ubuntu.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["ubuntu", "humanist", "sans-serif", "linux"],
+      "tags": [
+        "ubuntu",
+        "humanist",
+        "sans-serif",
+        "linux"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1799,7 +2314,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Ubuntu_Mono.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["ubuntu mono", "monospace", "code", "linux"],
+      "tags": [
+        "ubuntu mono",
+        "monospace",
+        "code",
+        "linux"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1816,7 +2336,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Cousine.svg",
       "releaseYear": "2013",
       "notes": null,
-      "tags": ["cousine", "monospace", "code"],
+      "tags": [
+        "cousine",
+        "monospace",
+        "code"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1833,7 +2357,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Inconsolata.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["inconsolata", "monospace", "code", "ligatures"],
+      "tags": [
+        "inconsolata",
+        "monospace",
+        "code",
+        "ligatures"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1850,7 +2379,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Anonymous_Pro.svg",
       "releaseYear": "2009",
       "notes": null,
-      "tags": ["anonymous pro", "monospace", "code", "fixed-width"],
+      "tags": [
+        "anonymous pro",
+        "monospace",
+        "code",
+        "fixed-width"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1867,7 +2401,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Roboto_Mono.svg",
       "releaseYear": "2015",
       "notes": null,
-      "tags": ["roboto mono", "monospace", "code"],
+      "tags": [
+        "roboto mono",
+        "monospace",
+        "code"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1884,7 +2422,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Roboto_Slab.svg",
       "releaseYear": "2013",
       "notes": null,
-      "tags": ["roboto slab", "slab serif", "modern"],
+      "tags": [
+        "roboto slab",
+        "slab serif",
+        "modern"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1901,7 +2443,11 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Roboto_Condensed.svg",
       "releaseYear": "2011",
       "notes": null,
-      "tags": ["roboto condensed", "condensed", "sans-serif"],
+      "tags": [
+        "roboto condensed",
+        "condensed",
+        "sans-serif"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     },
@@ -1918,7 +2464,12 @@
       "previewUrl": "https://fonts.gstatic.com/s/img/specimen/Titillium_Web.svg",
       "releaseYear": "2014",
       "notes": null,
-      "tags": ["titillium", "sans-serif", "web", "ui"],
+      "tags": [
+        "titillium",
+        "sans-serif",
+        "web",
+        "ui"
+      ],
       "createdAt": "2026-11-16",
       "updatedAt": "2026-11-16"
     }
