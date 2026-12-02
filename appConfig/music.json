@@ -86,6 +86,25 @@
         "fashion",
         "workout"
       ]
+    },
+    {
+      "id": "track-809237",
+      "title": "Four Seasons",
+      "artist": "Sega Williams",
+      "album": "",
+      "genre": "Lofi Beats, Chill",
+      "url": "https://cdn.uppbeat.io/audio-files/fe1a3946416d48e045a9e3d5d95f085f/695303b98c96a6abef233ee381f158fe/c8f92fac462528675b6369a3c8f4eab2/STREAMING-four-seasons-sega-williams-main-version-25106-01-51.mp3",
+      "downloadUrl": "https://cdn.uppbeat.io/audio-files/fe1a3946416d48e045a9e3d5d95f085f/695303b98c96a6abef233ee381f158fe/c8f92fac462528675b6369a3c8f4eab2/STREAMING-four-seasons-sega-williams-main-version-25106-01-51.mp3",
+      "artwork": "https://cdn.uppbeat.io/images-2025/music_retro-arcade.jpg?width=256&quality=85",
+      "license": "https://uppbeat.io/search/music/four+seasons+sega",
+      "licenseType": "royalty_free",
+      "sourceUrl": "https://uppbeat.io/music/tracks/sega-williams/four-seasons",
+      "duration": 151,
+      "tags": [
+        "lofi beats",
+        "chill",
+        "uppbeat"
+      ]
     }
   ],
   "collections": []
