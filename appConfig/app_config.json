@@ -36,6 +36,7 @@
   "robots": "index, follow",
   "googleAnalyticsId": "",
   "googleTagManagerId": "",
+
   "showProjects": true,
   "showScripts": true,
   "showEffects": true,
@@ -45,6 +46,7 @@
   "showBlog": false,
   "showTestimonials": false,
   "showSkills": false,
+
   "maintenanceMode": false,
   "themeColor": "#0A84FF",
   "backgroundColor": "#000000",
