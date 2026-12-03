@@ -68,23 +68,49 @@
   "toolkit": [
     {
       "group": "Motion & VFX",
-      "items": ["After Effects", "Premiere Pro", "Media Encoder", "CC Light Sweep", "Trapcode Particular", "Optical Flares"]
+      "items": [
+        "After Effects",
+        "Premiere Pro",
+        "Media Encoder",
+        "CC Light Sweep",
+        "Trapcode Particular",
+        "Optical Flares"
+      ]
     },
     {
       "group": "Design",
-      "items": ["Photoshop", "Illustrator", "Figma", "Canva Pro"]
+      "items": [
+        "Photoshop",
+        "Illustrator",
+        "Figma",
+        "Canva Pro"
+      ]
     },
     {
       "group": "3D & Compositing",
-      "items": ["Blender", "Cinema 4D Lite", "After Effects 3D Camera Tracker"]
+      "items": [
+        "Blender",
+        "Cinema 4D Lite",
+        "After Effects 3D Camera Tracker"
+      ]
     },
     {
       "group": "Development",
-      "items": ["Dart / Flutter", "JavaScript", "PowerShell", "Python", "Git & GitHub"]
+      "items": [
+        "Dart / Flutter",
+        "JavaScript",
+        "PowerShell",
+        "Python",
+        "Git & GitHub"
+      ]
     },
     {
       "group": "Audio",
-      "items": ["Audition", "MediaKit", "FFmpeg"]
+      "items": [
+        "Audition",
+        "MediaKit",
+        "FFmpeg"
+      ]
     }
   ],
   "journey": [
@@ -136,8 +162,6 @@
       "image": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/sawx_magazine_cover.jpg"
     }
   ],
-  "showreel": null,
-
   "showcaseSections": [
     {
       "title": "Portfolio",
@@ -161,7 +185,6 @@
       "watermarkText": "GADGET"
     }
   ],
-
   "contact": {
     "email": "merajulislam.m34@gmail.com",
     "intro": "Have a project in mind? I work with brands, creators, and studios on motion graphics, visual effects, and creative automation. Drop me a line — I usually reply within a day."
