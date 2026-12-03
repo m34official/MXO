@@ -75,6 +75,7 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
+      "hideLicenseUsage": false,
       "createdAt": "2026-10-25",
       "updatedAt": "2026-10-25"
     },
@@ -151,6 +152,7 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
+      "hideLicenseUsage": false,
       "createdAt": "2026-11-10",
       "updatedAt": "2026-11-11"
     },
@@ -225,6 +227,7 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
+      "hideLicenseUsage": false,
       "createdAt": "2026-11-15",
       "updatedAt": "2026-11-15"
     },
@@ -300,6 +303,7 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
+      "hideLicenseUsage": false,
       "createdAt": "2026-11-15",
       "updatedAt": "2026-11-15"
     },
@@ -380,6 +384,7 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
+      "hideLicenseUsage": false,
       "createdAt": "2026-11-15",
       "updatedAt": "2026-11-15"
     },
@@ -388,10 +393,10 @@
       "title": "ShajShiri Promo-2",
       "category": "video",
       "description": "A 9:16 vertical Facebook Reel for ShajShiri, a Dhaka-based saree brand, showcasing a handwoven white pastel-check cotton saree with multicolored butis and a woven pallu. I edited the full promo — beat-synced model shots by the carved wooden door, fabric close-ups with zoom transitions, soft cross-dissolves between scenes, and a clean logo end-card with the brand URL.",
-      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White.mp4",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.mp4",
       "tagline": "Everyday elegance, woven in color",
       "youtubeId": null,
-      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White.webp",
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 002.webp",
       "breakdowns": [],
       "effectIds": [],
       "softwareIds": [
@@ -471,7 +476,7 @@
       "style": "commercial-fashion",
       "mood": "soft, elegant, playful",
       "industry": "fashion & apparel",
-      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White.webp",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.webp",
       "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White.mp4",
       "embedSnippet": "<iframe src=\"https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1845362322977184&show_text=false&width=320\" width=\"320\" height=\"560\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe>",
       "isFree": false,
@@ -483,8 +488,9 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
+      "hideLicenseUsage": false,
       "createdAt": "2026-11-17",
-      "updatedAt": "2026-11-17"
+      "updatedAt": "2026-12-03"
     },
     {
       "id": "maliha-parvin-mukta-optimum-book",
@@ -572,6 +578,7 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
+      "hideLicenseUsage": false,
       "createdAt": "2026-12-02",
       "updatedAt": "2026-12-02"
     }
