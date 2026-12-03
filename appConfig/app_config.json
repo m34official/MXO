@@ -37,8 +37,8 @@
   "googleAnalyticsId": "",
   "googleTagManagerId": "",
   "showProjects": true,
-  "showScripts": true,
-  "showEffects": true,
+  "showScripts": false,
+  "showEffects": false,
   "showSoftware": false,
   "showMusic": true,
   "showAbout": true,
@@ -48,5 +48,9 @@
   "maintenanceMode": false,
   "themeColor": "#0A84FF",
   "backgroundColor": "#000000",
+  "accentLight": "",
+  "accentDark": "",
+  "backgroundColorLight": "",
+  "backgroundColorDark": "",
   "defaultLanguage": "en"
 }
