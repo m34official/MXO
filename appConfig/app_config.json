@@ -39,7 +39,7 @@
   "showProjects": true,
   "showScripts": true,
   "showEffects": true,
-  "showSoftware": true,
+  "showSoftware": false,
   "showMusic": true,
   "showAbout": true,
   "showBlog": false,
