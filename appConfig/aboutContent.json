@@ -202,7 +202,9 @@
       ],
       "background": "#ffff00",
       "watermarkText": "Hello",
-      "rotationSpeed": 0.5
+      "rotationSpeed": 0.5,
+      "slideSpeed": 20.0,
+      "keepCardsUpright": true
     },
     {
       "title": "SSD",
@@ -218,7 +220,9 @@
       ],
       "background": "#14365A",
       "watermarkText": "",
-      "rotationSpeed": 0.5
+      "rotationSpeed": 0.5,
+      "slideSpeed": 20.0,
+      "keepCardsUpright": true
     },
     {
       "title": "Gadget Ads Design",
@@ -231,7 +235,9 @@
       ],
       "background": "#0B0B0D",
       "watermarkText": "GADGET",
-      "rotationSpeed": 0.2
+      "rotationSpeed": 0.2,
+      "slideSpeed": 20.0,
+      "keepCardsUpright": true
     }
   ],
   "contact": {
