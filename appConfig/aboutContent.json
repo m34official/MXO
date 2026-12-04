@@ -203,7 +203,7 @@
       "background": "#ffff00",
       "watermarkText": "Hello",
       "rotationSpeed": 0.5,
-      "slideSpeed": 20.0,
+      "slideSpeed": 30.0,
       "keepCardsUpright": true
     },
     {
@@ -225,7 +225,7 @@
       "keepCardsUpright": true
     },
     {
-      "title": "Gadget Ads Design",
+      "title": "Radial Wheel",
       "layout": "radialWheel",
       "projectIds": [
         "maliha-parvin-mukta-optimum-book",
@@ -235,7 +235,7 @@
       ],
       "background": "#0B0B0D",
       "watermarkText": "GADGET",
-      "rotationSpeed": 0.2,
+      "rotationSpeed": 1.0,
       "slideSpeed": 20.0,
       "keepCardsUpright": true
     }
