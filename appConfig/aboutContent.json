@@ -75,6 +75,12 @@
         "CC Light Sweep",
         "Trapcode Particular",
         "Optical Flares"
+      ],
+      "softwareIds": [
+        "adobe-after-effects-2026",
+        "textyle-studio",
+        "adobe-illustrator-2026",
+        "adobe-illustrator-cc-2021"
       ]
     },
     {
@@ -84,6 +90,12 @@
         "Illustrator",
         "Figma",
         "Canva Pro"
+      ],
+      "softwareIds": [
+        "videocopilot-fx-console",
+        "adobe-illustrator-2026",
+        "textyle-studio",
+        "adobe-after-effects-2021"
       ]
     },
     {
@@ -92,6 +104,11 @@
         "Blender",
         "Cinema 4D Lite",
         "After Effects 3D Camera Tracker"
+      ],
+      "softwareIds": [
+        "aescripts-flow",
+        "move-anchor-point-4",
+        "videocopilot-fx-console"
       ]
     },
     {
@@ -102,6 +119,11 @@
         "PowerShell",
         "Python",
         "Git & GitHub"
+      ],
+      "softwareIds": [
+        "adobe-illustrator-cc-2021",
+        "videocopilot-fx-console",
+        "gradient8"
       ]
     },
     {
@@ -110,6 +132,13 @@
         "Audition",
         "MediaKit",
         "FFmpeg"
+      ],
+      "softwareIds": [
+        "fl-studio-2026",
+        "adobe-photoshop-cc-2026",
+        "adobe-illustrator-cc-2021",
+        "move-anchor-point-4",
+        "textyle-studio"
       ]
     }
   ],
@@ -166,23 +195,40 @@
     {
       "title": "Portfolio",
       "layout": "fanSpread",
-      "projectIds": [],
+      "projectIds": [
+        "comic-cosmic-assignment-package",
+        "rayns-computer-advertising-flayer",
+        "maliha-parvin-mukta-optimum-book"
+      ],
       "background": "#1B6BE0",
-      "watermarkText": ""
+      "watermarkText": "Hello",
+      "rotationSpeed": 0.5
     },
     {
-      "title": "Social Media Post Design",
+      "title": "SSD",
       "layout": "organicCluster",
-      "projectIds": [],
+      "projectIds": [
+        "shajshiri-promo-2",
+        "sony-plus-boishakh-advertising",
+        "rayns-computer-advertising-flayer",
+        "stock-1x1-flayer-bg-x2"
+      ],
       "background": "#1A237E",
-      "watermarkText": ""
+      "watermarkText": "",
+      "rotationSpeed": 0.5
     },
     {
       "title": "Gadget Ads Design",
       "layout": "radialWheel",
-      "projectIds": [],
+      "projectIds": [
+        "maliha-parvin-mukta-optimum-book",
+        "comic-cosmic-assignment-package",
+        "rayns-computer-advertising-flayer",
+        "shajshiri-promo-2"
+      ],
       "background": "#0B0B0D",
-      "watermarkText": "GADGET"
+      "watermarkText": "GADGET",
+      "rotationSpeed": 0.2
     }
   ],
   "contact": {
