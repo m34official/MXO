@@ -50,7 +50,7 @@
   "backgroundColor": "#000000",
   "accentLight": "",
   "accentDark": "",
-  "backgroundColorLight": "",
-  "backgroundColorDark": "",
+  "backgroundColorLight": "f8f7fc",
+  "backgroundColorDark": "13001f",
   "defaultLanguage": "en"
 }
