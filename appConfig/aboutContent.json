@@ -200,7 +200,7 @@
         "rayns-computer-advertising-flayer",
         "maliha-parvin-mukta-optimum-book"
       ],
-      "background": "#1B6BE0",
+      "background": "#ffff00",
       "watermarkText": "Hello",
       "rotationSpeed": 0.5
     },
@@ -216,7 +216,7 @@
         "shajshiri-promo-1",
         "maliha-parvin-mukta-optimum-book"
       ],
-      "background": "#1A237E",
+      "background": "#14365A",
       "watermarkText": "",
       "rotationSpeed": 0.5
     },
