@@ -139,6 +139,25 @@
       "sourceUrl": "https://uppbeat.io/pricing",
       "duration": 129,
       "tags": []
+    },
+    {
+      "id": "track-708015",
+      "title": "Another Happy Day",
+      "artist": "Oliver Massa",
+      "album": "",
+      "genre": "Happy",
+      "url": "https://cdn.uppbeat.io/audio-files/dea4043ccc3a0740a011ed2d8284ee82/f3f0216de3eb1547b6b653c8d2c811a1/3ead5aae4e6e2cc45e7a8c074287b317/STREAMING-another-happy-day-oliver-massa-main-version-18112-01-00.mp3",
+      "downloadUrl": "https://cdn.uppbeat.io/audio-files/dea4043ccc3a0740a011ed2d8284ee82/f3f0216de3eb1547b6b653c8d2c811a1/3ead5aae4e6e2cc45e7a8c074287b317/STREAMING-another-happy-day-oliver-massa-main-version-18112-01-00.mp3",
+      "artwork": "https://i.pinimg.com/1200x/87/b1/d1/87b1d17bb072e98281415bf24e6abf99.jpg",
+      "license": "https://uppbeat.io/music/tracks/oliver-massa/another-happy-day",
+      "licenseType": "royalty_free",
+      "sourceUrl": "https://uppbeat.io/pricing",
+      "duration": 60,
+      "tags": [
+        "cute",
+        "happy",
+        "kids"
+      ]
     }
   ],
   "collections": []
