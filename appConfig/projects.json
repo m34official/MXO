@@ -497,7 +497,7 @@
       "originalPublishDate": "2026-04-14",
       "sourceUrl": null,
       "altText": "Festive Pohela Boishakh motion graphics campaign for Sony Plus featuring traditional Bengali motifs and TV product promotions",
-      "metaDescription": "Sony Plus Pohela Boishakh 2025 Campaign — A vibrant 30-second square motion graphics ad celebrating Bengali New Year with traditional motifs and smooth animations promoting Sony TV products.",
+      "metaDescription": "Sony Plus Pohela Boishakh 2025 Campaign — A vibrant 30-second square motion graphics ad celebrating with traditional motifs and smooth animations promoting So",
       "subcategory": "seasonal-campaign",
       "style": "festive-cultural-commercial",
       "mood": "celebratory-warm-festive",
@@ -514,9 +514,9 @@
       "supportUrl": null,
       "issueTrackerUrl": null,
       "commentsEnabled": true,
-      "hideLicenseUsage": false,
+      "hideLicenseUsage": true,
       "createdAt": "2026-11-15",
-      "updatedAt": "2026-11-15"
+      "updatedAt": "2026-12-07"
     },
     {
       "id": "shajshiri-promo-2",
@@ -727,7 +727,7 @@
       "originalPublishDate": "2025-12-02",
       "sourceUrl": "https://www.facebook.com/reel/1499911498180519",
       "altText": "Educational promo video for Optimum Obs & Gynae Question Solve 3rd Edition by Dr. Maliha Parvin Mukta, featuring green screen compositing and book feature highlights for MS/FCPS candidates",
-      "metaDescription": "Promotional video for 'Optimum Obs & Gynae Question Solve' 3rd Edition by Dr. Maliha Parvin Mukta (Banglamed Publication). 119-second educational video with green screen VFX, targeting MS/FCPS Obstetrics & Gynecology exam candidates with updated 2026 solutions.",
+      "metaDescription": "Promotional video for 'Optimum Obs & Gynae Question Solve' 3rd Edition by Dr. Maliha Parvin Mukta (Banglamed Publication).",
       "subcategory": "educational-promo",
       "style": "informative-professional-medical",
       "mood": "trustworthy-educational-authoritative",
@@ -746,7 +746,7 @@
       "commentsEnabled": true,
       "hideLicenseUsage": false,
       "createdAt": "2026-12-02",
-      "updatedAt": "2026-12-02"
+      "updatedAt": "2026-12-07"
     },
     {
       "id": "zoomers-series-banglamed-foundation",
@@ -815,14 +815,7 @@
       ],
       "variants": [],
       "faq": [],
-      "files": [
-        {
-          "type": "video",
-          "name": "Zoomers Series - Banglamed - Last Of Us.webm",
-          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/Zoomers Series - Banglamed - Last Of Us.webm",
-          "kind": "asset"
-        }
-      ],
+      "files": [],
       "spec": {
         "durationSec": 45,
         "aspectRatio": "4:5",
@@ -935,14 +928,7 @@
       ],
       "variants": [],
       "faq": [],
-      "files": [
-        {
-          "type": "video",
-          "name": "Output - Banglamed Publication Updated.webm",
-          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/Output - Banglamed Publication Updated.webm",
-          "kind": "asset"
-        }
-      ],
+      "files": [],
       "spec": {
         "durationSec": 71,
         "aspectRatio": "9:16",
@@ -973,7 +959,7 @@
       "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png",
       "livePreviewUrl": null,
       "embedSnippet": null,
-      "isFree": true,
+      "isFree": false,
       "price": null,
       "currency": "USD",
       "payWhatYouWant": false,
