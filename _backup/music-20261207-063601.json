@@ -1,0 +1,130 @@
+{
+  "tracks": [
+    {
+      "id": "track-825141",
+      "title": "Possible Dreams",
+      "artist": "Eugenio Mininni",
+      "album": "MixKit",
+      "genre": "Classical",
+      "url": "https://assets.mixkit.co/music/599/599.mp3",
+      "artwork": "https://images.pexels.com/photos/8203430/pexels-photo-8203430.jpeg",
+      "license": "CC",
+      "licenseType": "original",
+      "duration": 159,
+      "tags": []
+    },
+    {
+      "id": "track-746104",
+      "title": "Terrain - UppBeat.io",
+      "artist": "Zimpzon",
+      "album": "UppBeat",
+      "genre": "Cinematic",
+      "url": "https://cdn.uppbeat.io/audio-files/e98a11e9b1c19795f4c5a2952ad4ad27/88ab2335ea96a9754884c93a46d9b82b/85633e390be8cd43ef7ef9d31a8fe18a/STREAMING-solitude-monument-music-main-version-28301-02-24.mp3",
+      "artwork": "https://images.pexels.com/photos/15227605/pexels-photo-15227605.jpeg",
+      "license": "Covered by your Uppbeat license when used in line with your plan.",
+      "licenseType": "original",
+      "duration": 264,
+      "tags": [
+        "atmospheric",
+        "cinematic",
+        "motivation",
+        "paid"
+      ]
+    },
+    {
+      "id": "track-237819",
+      "title": "Worlds",
+      "artist": "Tristan Barton",
+      "album": "",
+      "genre": "Cinematic",
+      "url": "https://cdn.uppbeat.io/audio-files/61e3af4b9b91217a32d749cd1a441e2e/22813d0427ee65aab5912f1799f3e43a/678e4daad9e949488c8550efaa1fed85/STREAMING-worlds-tristan-barton-main-version-49711-02-56.mp3",
+      "artwork": "https://images.pexels.com/photos/29431253/pexels-photo-29431253.jpeg",
+      "license": "",
+      "licenseType": "other",
+      "sourceUrl": "https://uppbeat.io/contributors/tristan-barton",
+      "duration": 176,
+      "tags": [
+        "contemporary",
+        "cinematic",
+        "memory",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "track-740080",
+      "title": "On My Own",
+      "artist": "Chill Winston",
+      "album": "",
+      "genre": "Montage",
+      "url": "https://cdn.uppbeat.io/audio-files/c088fe3ae8dd905e6e826b3992de870b/9290c672cf0d4e60985f239ede7526ee/fe2cca921f4b8f4d5a4488bff4585303/STREAMING-on-my-own-chill-winston-main-version-49662-02-59.mp3",
+      "artwork": "https://images.pexels.com/photos/9241895/pexels-photo-9241895.jpeg",
+      "license": "",
+      "licenseType": "royalty_free",
+      "sourceUrl": "https://uppbeat.io/music/tracks/chill-winston/on-my-own",
+      "duration": 179,
+      "tags": [
+        "future bass",
+        "montage",
+        "happy",
+        "showreel"
+      ]
+    },
+    {
+      "id": "track-929871",
+      "title": "Leaping Jaguar",
+      "artist": "Evgeny Bardyuzha",
+      "album": "",
+      "genre": "Rock",
+      "url": "https://cdn.uppbeat.io/audio-files/544a4329ce2d4ff8aa797090d0d6f348/7bc1ed2c971d89ca3d9e5aa531720c69/aea687e8db2bd6eea4b1f0bbb042a074/STREAMING-leaping-jaguar-evgeny-bardyuzha-main-version-47804-01-48.mp3",
+      "artwork": "https://c4.wallpaperflare.com/wallpaper/806/303/722/black-hole-nebula-universe-vortex-wallpaper-preview.jpg",
+      "license": "",
+      "licenseType": "royalty_free",
+      "sourceUrl": "https://uppbeat.io/music/tracks/evgeny-bardyuzha/leaping-jaguar",
+      "duration": 108,
+      "tags": [
+        "house",
+        "fashion",
+        "workout"
+      ]
+    },
+    {
+      "id": "track-809237",
+      "title": "Four Seasons",
+      "artist": "Sega Williams",
+      "album": "",
+      "genre": "Lofi Beats, Chill",
+      "url": "https://cdn.uppbeat.io/audio-files/fe1a3946416d48e045a9e3d5d95f085f/695303b98c96a6abef233ee381f158fe/c8f92fac462528675b6369a3c8f4eab2/STREAMING-four-seasons-sega-williams-main-version-25106-01-51.mp3",
+      "downloadUrl": "https://cdn.uppbeat.io/audio-files/fe1a3946416d48e045a9e3d5d95f085f/695303b98c96a6abef233ee381f158fe/c8f92fac462528675b6369a3c8f4eab2/STREAMING-four-seasons-sega-williams-main-version-25106-01-51.mp3",
+      "artwork": "https://cdn.uppbeat.io/images-2025/music_retro-arcade.jpg?width=256&quality=85",
+      "license": "https://uppbeat.io/search/music/four+seasons+sega",
+      "licenseType": "royalty_free",
+      "sourceUrl": "https://uppbeat.io/music/tracks/sega-williams/four-seasons",
+      "duration": 151,
+      "tags": [
+        "lofi beats",
+        "chill",
+        "uppbeat"
+      ]
+    },
+    {
+      "id": "track-255425",
+      "title": "Skybound",
+      "artist": "Light Prism",
+      "album": "",
+      "genre": "light prism skybound uppbeat",
+      "url": "https://cdn.uppbeat.io/audio-files/9583f26365524c1fd29556a9a901dcfe/07ce345f0b8c29f21f156ad47c78ad55/69884bc0e448c26c2340d886cee7d2ce/STREAMING-skybound-light-prism-main-version-47480-02-32.mp3",
+      "downloadUrl": "https://cdn.uppbeat.io/audio-files/9583f26365524c1fd29556a9a901dcfe/07ce345f0b8c29f21f156ad47c78ad55/69884bc0e448c26c2340d886cee7d2ce/STREAMING-skybound-light-prism-main-version-47480-02-32.mp3",
+      "artwork": "https://i.pinimg.com/736x/d5/bc/18/d5bc187059f0a721ae0122ae4f313469.jpg",
+      "license": "",
+      "licenseType": "royalty_free",
+      "sourceUrl": "https://uppbeat.io/music/tracks/light-prism/skybound",
+      "duration": 152,
+      "tags": [
+        "majestic beats",
+        "sports",
+        "uppbeat"
+      ]
+    }
+  ],
+  "collections": []
+}
