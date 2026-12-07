@@ -586,15 +586,15 @@
       "id": "zoomers-series-banglamed-foundation",
       "title": "Zoomers Series - Banglamed Foundation",
       "category": "motion_graphics",
-      "description": "",
+      "description": "A dynamic motion graphics series created for Banglamed Foundation's MBBS admission campaign with an Eid special offer theme. Features smooth transitions, modern typography, and engaging visual effects to promote educational opportunities.",
       "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/Zoomers Series - Banglamed - Last Of Us.webm",
       "tagline": "Easy - Smart - Effective",
       "youtubeId": null,
       "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/thumb.png",
       "breakdowns": [
         {
-          "id": "",
-          "title": "Frames",
+          "id": "frames-breakdown",
+          "title": "Animation Frames & Key Moments",
           "images": [
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_5doee7ylqo.gif",
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_f5eump13og.png",
@@ -623,20 +623,48 @@
       "fontIds": [
         "poppins"
       ],
-      "tags": [],
-      "keywords": [],
-      "dominantColors": [],
-      "previewImages": [],
+      "tags": [
+        "motion-graphics",
+        "educational",
+        "mbbs",
+        "eid-special",
+        "banglamed"
+      ],
+      "keywords": [
+        "MBBS admission",
+        "medical education",
+        "Banglamed",
+        "Eid offer",
+        "motion design",
+        "After Effects",
+        "educational promo"
+      ],
+      "dominantColors": [
+        "#1a73e8",
+        "#ffffff",
+        "#f5f5f5"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_pj7lmxkuac.png"
+      ],
       "variants": [],
       "faq": [],
-      "files": [],
+      "files": [
+        {
+          "name": "Zoomers Series - Banglamed - Last Of Us.webm",
+          "type": "video",
+          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/Zoomers Series - Banglamed - Last Of Us.webm"
+        }
+      ],
       "spec": {
         "durationSec": 45,
         "aspectRatio": "4:5",
+        "resolution": "1080x1350",
+        "fps": 30,
         "audioTrackId": "track-255425"
       },
       "translations": {},
-      "client": "Banglamed",
+      "client": "Banglamed Foundation",
       "year": 2026,
       "license": "commercial",
       "licenseUrl": null,
@@ -647,14 +675,14 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2026-12-07",
       "sourceUrl": null,
-      "altText": null,
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
+      "altText": "Motion graphics video for Banglamed Foundation MBBS admission campaign featuring smooth animations and modern design",
+      "metaDescription": "Professional motion graphics created for Banglamed Foundation's MBBS admission Eid special offer campaign. Features dynamic animations and modern typography.",
+      "subcategory": "promotional",
+      "style": "modern-minimal",
+      "mood": "professional-energetic",
+      "industry": "education",
       "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_pj7lmxkuac.png",
       "livePreviewUrl": null,
       "embedSnippet": null,
@@ -675,23 +703,23 @@
       "id": "ekushe-boi-mela-banglamed",
       "title": "Ekushe Boi Mela - Banglamed",
       "category": "video",
-      "description": "",
+      "description": "A promotional video created for Banglamed Publication's participation in Ekushe Boi Mela (February Book Fair), Bangladesh's largest literary event. The video showcases their publications and celebrates Bengali literature and culture with elegant motion graphics and smooth transitions.",
       "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/Output - Banglamed Publication Updated.webm",
-      "tagline": null,
+      "tagline": "Celebrating Bengali Literature",
       "youtubeId": null,
       "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png",
       "breakdowns": [
         {
-          "id": "",
-          "title": "Frames",
+          "id": "frames-breakdown",
+          "title": "Key Frames",
           "images": [
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_ajkh4eixpf.png",
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png"
           ]
         },
         {
-          "id": "",
-          "title": "Flow",
+          "id": "flow-breakdown",
+          "title": "Animation Flow",
           "images": [
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_akpclnfw1m.png",
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_lf3oi0uufb.png",
@@ -714,21 +742,50 @@
       "fontIds": [
         "poppins"
       ],
-      "tags": [],
-      "keywords": [],
-      "dominantColors": [],
-      "previewImages": [],
+      "tags": [
+        "book-fair",
+        "ekushe-boi-mela",
+        "banglamed-publication",
+        "literary",
+        "cultural"
+      ],
+      "keywords": [
+        "Ekushe Boi Mela",
+        "Book Fair",
+        "Banglamed Publication",
+        "Bengali literature",
+        "February book fair",
+        "publishing",
+        "cultural event"
+      ],
+      "dominantColors": [
+        "#d32f2f",
+        "#ffffff",
+        "#212121"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png"
+      ],
       "variants": [],
       "faq": [],
-      "files": [],
+      "files": [
+        {
+          "name": "Output - Banglamed Publication Updated.webm",
+          "type": "video",
+          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/Output - Banglamed Publication Updated.webm"
+        }
+      ],
       "spec": {
         "durationSec": 71,
-        "editingSoftware": "aem"
+        "aspectRatio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2021"
       },
       "translations": {},
       "client": "Banglamed Publication",
       "year": 2026,
-      "license": "",
+      "license": "all-rights-reserved",
       "licenseUrl": null,
       "commercialUseAllowed": false,
       "attributionRequired": true,
@@ -737,14 +794,14 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2026-12-07",
       "sourceUrl": "https://www.facebook.com/reel/1605646930766940",
-      "altText": null,
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
+      "altText": "Promotional video for Banglamed Publication at Ekushe Boi Mela featuring book displays and cultural celebration",
+      "metaDescription": "Professional promotional video for Banglamed Publication's participation in Ekushe Boi Mela 2026, celebrating Bengali literature and publishing excellence.",
+      "subcategory": "promotional",
+      "style": "elegant-cultural",
+      "mood": "celebratory-professional",
+      "industry": "publishing",
       "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png",
       "livePreviewUrl": null,
       "embedSnippet": null,
