@@ -651,9 +651,10 @@
       "faq": [],
       "files": [
         {
-          "name": "Zoomers Series - Banglamed - Last Of Us.webm",
           "type": "video",
-          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/Zoomers Series - Banglamed - Last Of Us.webm"
+          "name": "Zoomers Series - Banglamed - Last Of Us.webm",
+          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/Zoomers Series - Banglamed - Last Of Us.webm",
+          "kind": "asset"
         }
       ],
       "spec": {
@@ -770,14 +771,14 @@
       "faq": [],
       "files": [
         {
-          "name": "Output - Banglamed Publication Updated.webm",
           "type": "video",
-          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/Output - Banglamed Publication Updated.webm"
+          "name": "Output - Banglamed Publication Updated.webm",
+          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/Output - Banglamed Publication Updated.webm",
+          "kind": "asset"
         }
       ],
       "spec": {
         "durationSec": 71,
-        "aspectRatio": "9:16",
         "resolution": "1080x1920",
         "fps": 30,
         "editingSoftware": "Adobe After Effects 2021"
