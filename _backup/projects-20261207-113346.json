@@ -1,0 +1,1078 @@
+{
+  "projects": [
+    {
+      "id": "stock-1x1-flayer-bg-x2",
+      "title": "Stock 1x1 Flayer BG X2",
+      "category": "flyer",
+      "description": "A versatile set of abstract geometric background designs created for corporate and personal branding. Features clean vector shapes with a modern blue gradient aesthetic, optimized for Instagram posts and digital flyers.",
+      "intro": null,
+      "tagline": "D for D",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/stock-1x1-flayer-bg-x2-stoc/stock_1x1_flayer_bg_x2.webp",
+      "breakdowns": [],
+      "effectIds": [],
+      "softwareIds": [
+        "adobe-illustrator-2026"
+      ],
+      "fontIds": [],
+      "tags": [
+        "background",
+        "illustrator",
+        "vector",
+        "shape",
+        "blue",
+        "geometric",
+        "corporate",
+        "instagram-post"
+      ],
+      "keywords": [
+        "vector background",
+        "blue geometric design",
+        "corporate flyer template",
+        "abstract shape art",
+        "Instagram post background",
+        "Adobe Illustrator asset"
+      ],
+      "dominantColors": [
+        "#1E3A8A",
+        "#3B82F6",
+        "#93C5FD",
+        "#FFFFFF"
+      ],
+      "previewImages": [],
+      "variants": [],
+      "faq": [],
+      "files": [
+        {
+          "name": "Stock 1x1 Flayer BG X2",
+          "url": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/stock-1x1-flayer-bg-x2-stoc/stock_1x1_flayer_bg_x2.ai",
+          "kind": "asset",
+          "format": ".ai",
+          "fileSizeBytes": 7338458,
+          "colorMode": "RGB"
+        }
+      ],
+      "spec": {
+        "format": "instagram_post",
+        "colorMode": "RGB",
+        "printDpi": 300,
+        "artboardCount": 2
+      },
+      "translations": {},
+      "client": "Genesis",
+      "year": 2026,
+      "license": "cc0",
+      "licenseUrl": null,
+      "commercialUseAllowed": true,
+      "attributionRequired": false,
+      "redistributionAllowed": true,
+      "status": "published",
+      "visibility": "public",
+      "featured": true,
+      "version": "1.0.0",
+      "originalPublishDate": "2026-10-25",
+      "sourceUrl": null,
+      "altText": "Abstract blue geometric vector background design for corporate flyers and Instagram posts",
+      "metaDescription": "Free CC0 licensed vector background set featuring modern blue geometric shapes. Perfect for corporate branding, Instagram posts, and digital flyers. Created in Adobe Illustrator 2026.",
+      "subcategory": "background-design",
+      "style": "modern-minimal-geometric",
+      "mood": "professional-clean",
+      "industry": "corporate-branding",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/stock-1x1-flayer-bg-x2-stoc/stock_1x1_flayer_bg_x2.webp",
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": true,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": "free",
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": false,
+      "createdAt": "2026-10-25",
+      "updatedAt": "2026-10-25"
+    },
+    {
+      "id": "comic-cosmic-assignment-package",
+      "title": "Comic Cosmic Assignment Package",
+      "category": "motion_graphics",
+      "description": "A surreal cosmic-themed motion graphics package featuring dreamy jelly textures, melting fire effects, and universe-inspired visuals. Created as a creative assignment showcasing advanced compositing and 3D presentation techniques with vibrant color grading.",
+      "intro": "https://github.com/MerajXo/MXO/raw/refs/heads/main/assets/projects/comic-cosmic-assignment-comi/T%20n%20C%203D%20Presentation%20.mp4",
+      "tagline": "Surreal Dreams in Motion",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/portfolio34_c_fuad_badhon.jpg",
+      "breakdowns": [
+        {
+          "id": "cosmic-breakdown",
+          "title": "Cosmic Visual Breakdown",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_jelly.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_melting_fire.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_universe.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/ploteriin_for_fuad_badhon.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/magazine_portfolio21.jpg"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "gradient8",
+        "aescripts-flow",
+        "adobe-after-effects-2021",
+        "adobe-photoshop-2021"
+      ],
+      "fontIds": [
+        "broadway",
+        "poppins"
+      ],
+      "tags": [
+        "surreal",
+        "cosmic",
+        "3d-presentation",
+        "jelly-texture",
+        "melting-fire",
+        "universe",
+        "creative-assignment",
+        "compositing"
+      ],
+      "keywords": [
+        "surreal motion graphics",
+        "cosmic visual effects",
+        "jelly texture animation",
+        "melting fire effect",
+        "3D presentation design",
+        "creative assignment portfolio",
+        "After Effects compositing"
+      ],
+      "dominantColors": [
+        "#1A0B2E",
+        "#FF6B35",
+        "#00F5D4",
+        "#7B2CBF",
+        "#FFD700"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_jelly.jpg",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_melting_fire.jpg",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_universe.jpg",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/ploteriin_for_fuad_badhon.jpg",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/magazine_portfolio21.jpg"
+      ],
+      "variants": [],
+      "faq": [],
+      "files": [
+        {
+          "name": "SawX Comic Design Source",
+          "url": "https://drive.google.com/uc?export=download&id=1EX5jw75JWpsNhVMFmax4MBOoNwQRECQm",
+          "kind": "source",
+          "format": ".zip"
+        }
+      ],
+      "spec": {
+        "durationSec": 60,
+        "aspectRatio": "16:9",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
+      "translations": {},
+      "client": "Fuad Badhon",
+      "year": 2024,
+      "license": "cc_by",
+      "licenseUrl": null,
+      "commercialUseAllowed": true,
+      "attributionRequired": true,
+      "redistributionAllowed": true,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2024-11-10",
+      "sourceUrl": null,
+      "altText": "Surreal cosmic motion graphics package featuring jelly textures, melting fire effects, and universe-inspired 3D presentation visuals",
+      "metaDescription": "Creative cosmic-themed motion graphics assignment showcasing surreal jelly textures, melting fire VFX, and universe visuals. Created with After Effects and Photoshop for Fuad Badhon.",
+      "subcategory": "experimental",
+      "style": "surreal-cosmic",
+      "mood": "dreamy-vibrant-mysterious",
+      "industry": "creative-arts",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/sawx_magazine_cover.jpg",
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": true,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": false,
+      "createdAt": "2026-11-10",
+      "updatedAt": "2026-11-11"
+    },
+    {
+      "id": "shajshiri-promo-1",
+      "title": "ShajShiri Promo-1",
+      "category": "video",
+      "description": "A bold red-themed promotional video for ShajShiri, a Dhaka-based handloom saree brand. Features dynamic transitions, fabric close-ups, and elegant typography showcasing their premium textile collection with a striking crimson color palette.",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.mp4",
+      "tagline": "Tradition Woven in Crimson",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.webp",
+      "breakdowns": [],
+      "effectIds": [],
+      "softwareIds": [
+        "adobe-after-effects-2026",
+        "adobe-media-encoder-2025"
+      ],
+      "fontIds": [
+        "montserrat",
+        "poppins"
+      ],
+      "tags": [
+        "saree",
+        "fashion-reel",
+        "brand-promo",
+        "vertical-video",
+        "handloom",
+        "textile",
+        "red-theme",
+        "bangladeshi-brand"
+      ],
+      "keywords": [
+        "ShajShiri promo",
+        "saree brand video",
+        "handloom fashion reel",
+        "Bangladeshi textile ad",
+        "red themed fashion video",
+        "vertical promo editing",
+        "After Effects fashion"
+      ],
+      "dominantColors": [
+        "#B91C1C",
+        "#FFFFFF",
+        "#1F2937",
+        "#FCA5A5"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.webp",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 002.webp"
+      ],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 30,
+        "aspectRatio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2026"
+      },
+      "translations": {
+        "bn": {
+          "title": "শাজশিরি প্রোমো-১",
+          "description": "ঢাকাভিত্তিক হ্যান্ডলুম শাড়ি ব্র্যান্ড শাজশিরির জন্য লাল থিমের প্রোমোশনাল ভিডিও — প্রিমিয়াম টেক্সটাইল কালেকশনের ডায়নামিক ট্রানজিশন ও এলিগেন্ট টাইপোগ্রাফি সহ।"
+        }
+      },
+      "client": "ShajShiri",
+      "year": 2025,
+      "license": "cc_by_nc",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": false,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2025-11-15",
+      "sourceUrl": null,
+      "altText": "Bold red-themed promotional video for ShajShiri handloom saree brand featuring fabric close-ups and elegant typography",
+      "metaDescription": "ShajShiri Promo-1 — A striking red-themed 30-second vertical video for the Dhaka-based handloom saree brand. Features dynamic transitions and premium textile showcase edited in After Effects 2026.",
+      "subcategory": "reels",
+      "style": "bold-elegant-fashion",
+      "mood": "confident-traditional-premium",
+      "industry": "fashion & apparel",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.webp",
+      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.mp4",
+      "embedSnippet": null,
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": false,
+      "createdAt": "2026-11-15",
+      "updatedAt": "2026-11-15"
+    },
+    {
+      "id": "rayns-computer-advertising-flayer",
+      "title": "Rayns Computer Advertising Flyer",
+      "category": "flyer",
+      "description": "A comprehensive set of advertising flyers for Rayns Computer, showcasing gaming PC builds, student packages, and office combos. Features bold typography, product photography integration, and vibrant color schemes tailored for social media and print marketing.",
+      "intro": null,
+      "tagline": "Power Your Performance",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_Gaming_PC_45K_Build.webp",
+      "breakdowns": [],
+      "effectIds": [],
+      "softwareIds": [
+        "adobe-illustrator-2026"
+      ],
+      "fontIds": [
+        "poppins",
+        "montserrat"
+      ],
+      "tags": [
+        "gaming-pc",
+        "computer-store",
+        "advertising",
+        "flyer-design",
+        "tech-retail",
+        "student-package",
+        "social-media-ad"
+      ],
+      "keywords": [
+        "gaming PC flyer",
+        "computer store advertisement",
+        "tech retail marketing",
+        "student PC package design",
+        "social media tech ad",
+        "Adobe Illustrator flyer",
+        "PC build promotion"
+      ],
+      "dominantColors": [
+        "#FF6B00",
+        "#1A1A2E",
+        "#FFFFFF",
+        "#00D4FF",
+        "#FFD700"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_17K_Build_With_GPU.webp",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_Student_Pack_24K_Build.webp",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_Ultimate_Gaming_Experience.webp",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RaynsComputer_Student_Best_Combo_Orange.webp",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RaynsComputer_Student_Best_Combo_white.webp"
+      ],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "format": "instagram_post",
+        "colorMode": "RGB",
+        "printDpi": 300,
+        "artboardCount": 1
+      },
+      "translations": {},
+      "client": "Rayns Computer",
+      "year": 2025,
+      "license": "cc_by_nc",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": false,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2025-11-15",
+      "sourceUrl": null,
+      "altText": "Advertising flyer set for Rayns Computer featuring gaming PC builds, student packages, and office combos with bold typography",
+      "metaDescription": "Professional advertising flyer designs for Rayns Computer showcasing gaming PCs, student packages, and office combos. Created in Adobe Illustrator 2026 with vibrant tech-focused aesthetics.",
+      "subcategory": "product-advertising",
+      "style": "bold-tech-commercial",
+      "mood": "energetic-modern-gaming",
+      "industry": "technology-retail",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_Gaming_PC_45K_Build.webp",
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": false,
+      "createdAt": "2026-11-15",
+      "updatedAt": "2026-11-15"
+    },
+    {
+      "id": "sony-plus-boishakh-advertising",
+      "title": "Sony Plus Boishakh Advertising",
+      "category": "motion_graphics",
+      "description": "A festive Pohela Boishakh (Bengali New Year) motion graphics campaign for Sony Plus electronics. Celebrates Bengali culture with traditional motifs, vibrant colors, and smooth animated transitions promoting TV products during the new year season.",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.mp4",
+      "tagline": "নতুন বছর, নতুন অভিজ্ঞতা",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.webp",
+      "breakdowns": [
+        {
+          "id": "workflow-breakdown",
+          "title": "Animation Workflow",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025_BTE1.webp",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025_BTE2.webp",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025_BTE3.webp",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025_BTE4.webp",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025_BTE5.webp"
+          ]
+        }
+      ],
+      "effectIds": [],
+      "softwareIds": [
+        "aescripts-flow",
+        "gradient8",
+        "adobe-illustrator-2026",
+        "adobe-media-encoder-2025",
+        "adobe-after-effects-2026"
+      ],
+      "fontIds": [
+        "montserrat",
+        "poppins"
+      ],
+      "tags": [
+        "pohela-boishakh",
+        "bengali-new-year",
+        "electronics-ad",
+        "cultural-campaign",
+        "sony-plus",
+        "festive-motion",
+        "tv-advertising"
+      ],
+      "keywords": [
+        "Pohela Boishakh ad",
+        "Bengali New Year campaign",
+        "Sony Plus motion graphics",
+        "festive electronics ad",
+        "cultural celebration video",
+        "TV advertising Bangladesh",
+        "new year promotion"
+      ],
+      "dominantColors": [
+        "#DC2626",
+        "#FBBF24",
+        "#16A34A",
+        "#FFFFFF",
+        "#1E293B"
+      ],
+      "previewImages": [],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 30,
+        "aspectRatio": "1:1",
+        "resolution": "1080x1080",
+        "fps": 30
+      },
+      "translations": {
+        "bn": {
+          "title": "সনি প্লাস বৈশাখ বিজ্ঞাপন",
+          "description": "সনি প্লাস ইলেকট্রনিক্সের জন্য ঐতিহ্যবাহী পহেলা বৈশাখ মোশন গ্রাফিক্স ক্যাম্পেইন — বাংলা সংস্কৃতির উদযাপনে টিভি পণ্যের প্রচার।"
+        }
+      },
+      "client": "Sony Plus",
+      "year": 2026,
+      "license": "cc_by_nc",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": false,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2026-04-14",
+      "sourceUrl": null,
+      "altText": "Festive Pohela Boishakh motion graphics campaign for Sony Plus featuring traditional Bengali motifs and TV product promotions",
+      "metaDescription": "Sony Plus Pohela Boishakh 2025 Campaign — A vibrant 30-second square motion graphics ad celebrating with traditional motifs and smooth animations promoting So",
+      "subcategory": "seasonal-campaign",
+      "style": "festive-cultural-commercial",
+      "mood": "celebratory-warm-festive",
+      "industry": "consumer-electronics",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.webp",
+      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.mp4",
+      "embedSnippet": null,
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": true,
+      "createdAt": "2026-11-15",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "shajshiri-promo-2",
+      "title": "ShajShiri Promo-2",
+      "category": "video",
+      "description": "A 9:16 vertical Facebook Reel for ShajShiri, a Dhaka-based saree brand, showcasing a handwoven white pastel-check cotton saree with multicolored butis and a woven pallu. Edited with beat-synced model shots by carved wooden doors, fabric close-ups with zoom transitions, soft cross-dissolves, and a clean logo end-card.",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.mp4",
+      "tagline": "Everyday elegance, woven in color",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 002.webp",
+      "breakdowns": [],
+      "effectIds": [],
+      "softwareIds": [
+        "adobe-after-effects-2026",
+        "adobe-media-encoder-2025"
+      ],
+      "fontIds": [
+        "montserrat",
+        "poppins"
+      ],
+      "tags": [
+        "saree",
+        "fashion-reel",
+        "brand-promo",
+        "facebook-reels",
+        "vertical-video",
+        "handloom",
+        "textile",
+        "check-pattern",
+        "pastel",
+        "reels-editing"
+      ],
+      "keywords": [
+        "ShajShiri saree",
+        "saree promotional video",
+        "facebook reels editing",
+        "fashion reel Bangladesh",
+        "handloom saree ad",
+        "check cotton saree",
+        "saree brand promo",
+        "after effects fashion reel",
+        "vertical video editing"
+      ],
+      "dominantColors": [
+        "#FAF6F2",
+        "#F2A7C3",
+        "#B98FE0",
+        "#8FD4E8",
+        "#93C9A5",
+        "#E6A97C"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 003.webp",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 004.webp",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 005.webp"
+      ],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 30,
+        "aspectRatio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2026"
+      },
+      "translations": {
+        "bn": {
+          "title": "শাজশিরি প্রোমো-২",
+          "description": "ঢাকাভিত্তিক শাড়ি ব্র্যান্ড শাজশিরির জন্য ৯:১৬ ভার্টিক্যাল ফেসবুক রিল — হাতে বোনা সাদা প্যাস্টেল চেক সুতি শাড়ির প্রমোশনাল ভিডিও এডিটিং।"
+        }
+      },
+      "client": "ShajShiri",
+      "year": 2026,
+      "license": "cc_by_nc",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": false,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2026-11-17",
+      "sourceUrl": "https://www.facebook.com/reel/1845362322977184",
+      "altText": "Model wearing a white pastel-check cotton saree with multicolored butis, posing in front of a carved wooden door; close-ups of the woven pallu and fringes; ends with the ShajShiri logo and website www.shajshiri.com.",
+      "metaDescription": "ShajShiri Promo-2 — a 30-second 9:16 Facebook Reel for the ShajShiri saree brand (Dhaka), showcasing a handwoven pastel-check cotton saree. Edited in After Effects with beat-synced transitions and a branded end-card.",
+      "subcategory": "reels",
+      "style": "commercial-fashion",
+      "mood": "soft, elegant, playful",
+      "industry": "fashion & apparel",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.webp",
+      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.mp4",
+      "embedSnippet": "<iframe src=\"https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1845362322977184&show_text=false&width=320\" width=\"320\" height=\"560\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe>",
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": false,
+      "createdAt": "2026-11-17",
+      "updatedAt": "2026-12-03"
+    },
+    {
+      "id": "maliha-parvin-mukta-optimum-book",
+      "title": "Maliha Parvin Mukta - Optimum Book",
+      "category": "video",
+      "description": "An educational promotional video for 'Optimum Obs & Gynae Question Solve' (3rd Edition) by Dr. Maliha Parvin Mukta, published by Banglamed Publication. Features green screen compositing, dynamic text animations, and book feature highlights targeting MS/FCPS exam candidates with updated 2026 question solutions.",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta_Optimum Book.mp4",
+      "tagline": "Gynaecology Question Solve",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_t.png",
+      "breakdowns": [
+        {
+          "id": "flow-breakdown",
+          "title": "Animation Flow & Key Frames",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_4.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 1.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 2.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 3.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "adobe-after-effects-2021",
+        "saber-by-video-copilot",
+        "textyle-studio",
+        "move-anchor-point-4",
+        "videocopilot-fx-console",
+        "aescripts-flow"
+      ],
+      "fontIds": [
+        "poppins",
+        "montserrat",
+        "oswald"
+      ],
+      "tags": [
+        "green-screen",
+        "medical-education",
+        "book-promo",
+        "fcps-exam",
+        "ms-exam",
+        "gynaecology",
+        "banglamed-publication",
+        "educational-video"
+      ],
+      "keywords": [
+        "Optimum Obs Gynae book",
+        "Dr Maliha Parvin Mukta",
+        "FCPS question solve",
+        "MS exam preparation",
+        "gynaecology textbook promo",
+        "medical education video",
+        "Banglamed Publication",
+        "green screen compositing"
+      ],
+      "dominantColors": [
+        "#166534",
+        "#FFFFFF",
+        "#FCD34D",
+        "#1F2937",
+        "#DCFCE7"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 1.png",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 2.png",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 3.png"
+      ],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 119,
+        "aspectRatio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2021",
+        "formats": [
+          ".mp4"
+        ],
+        "audioTrackId": "track-809237"
+      },
+      "translations": {
+        "bn": {
+          "title": "মালিহা পারভীন মুক্তা - অপ্টিমাম বুক",
+          "description": "ডা. মালিহা পারভীন মুক্তার 'অপ্টিমাম অবস অ্যান্ড গাইনি কোয়েশ্চেন সলভ' (৩য় সংস্করণ) বইয়ের শিক্ষামূলক প্রচার ভিডিও — গ্রিন স্ক্রিন কম্পোজিটিং ও ডায়নামিক টেক্সট অ্যানিমেশন সহ এমএস/এফসিপিএস পরীক্ষার্থীদের জন্য।"
+        }
+      },
+      "client": "Banglamed Publication",
+      "year": 2025,
+      "license": "all-rights-reserved",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": false,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2025-12-02",
+      "sourceUrl": "https://www.facebook.com/reel/1499911498180519",
+      "altText": "Educational promo video for Optimum Obs & Gynae Question Solve 3rd Edition by Dr. Maliha Parvin Mukta, featuring green screen compositing and book feature highlights for MS/FCPS candidates",
+      "metaDescription": "Promotional video for 'Optimum Obs & Gynae Question Solve' 3rd Edition by Dr. Maliha Parvin Mukta (Banglamed Publication).",
+      "subcategory": "educational-promo",
+      "style": "informative-professional-medical",
+      "mood": "trustworthy-educational-authoritative",
+      "industry": "medical-education-publishing",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_t.png",
+      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta_Optimum Book.mp4",
+      "embedSnippet": "<iframe src=\"https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1499911498180519&show_text=false&width=320\" width=\"320\" height=\"560\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe>",
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": false,
+      "createdAt": "2026-12-02",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "zoomers-series-banglamed-foundation",
+      "title": "Zoomers Series - Banglamed Foundation",
+      "category": "motion_graphics",
+      "description": "A dynamic motion graphics series created for Banglamed Foundation's MBBS admission campaign with an Eid special offer theme. Features smooth transitions, modern typography, and engaging visual effects to promote educational opportunities.",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/Zoomers Series - Banglamed - Last Of Us.webm",
+      "tagline": "Easy - Smart - Effective",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/thumb.png",
+      "breakdowns": [
+        {
+          "id": "frames-breakdown",
+          "title": "Animation Frames & Key Moments",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_5doee7ylqo.gif",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_f5eump13og.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_niq1bz9yrx.gif",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_1od78ghtz0.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_fnt6fyv4wp.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_pj7lmxkuac.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_vkcuapcfzp.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_wxhrtrybhg.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "gradient8",
+        "aescripts-flow",
+        "adobe-illustrator-cc-2021",
+        "adobe-after-effects-2021",
+        "saber-by-video-copilot",
+        "textyle-studio",
+        "move-anchor-point-4",
+        "videocopilot-fx-console"
+      ],
+      "fontIds": [
+        "poppins"
+      ],
+      "tags": [
+        "motion-graphics",
+        "educational",
+        "mbbs",
+        "eid-special",
+        "banglamed"
+      ],
+      "keywords": [
+        "MBBS admission",
+        "medical education",
+        "Banglamed",
+        "Eid offer",
+        "motion design",
+        "After Effects",
+        "educational promo"
+      ],
+      "dominantColors": [
+        "#1a73e8",
+        "#ffffff",
+        "#f5f5f5"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_pj7lmxkuac.png"
+      ],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 45,
+        "aspectRatio": "4:5",
+        "resolution": "1080x1350",
+        "fps": 30,
+        "audioTrackId": "track-255425"
+      },
+      "translations": {},
+      "client": "Banglamed Publication",
+      "year": 2026,
+      "license": "commercial",
+      "licenseUrl": null,
+      "commercialUseAllowed": true,
+      "attributionRequired": true,
+      "redistributionAllowed": true,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2026-12-07",
+      "sourceUrl": null,
+      "altText": "Motion graphics video for Banglamed Foundation MBBS admission campaign featuring smooth animations and modern design",
+      "metaDescription": "Professional motion graphics created for Banglamed Foundation's MBBS admission Eid special offer campaign. Features dynamic animations and modern typography.",
+      "subcategory": "promotional",
+      "style": "modern-minimal",
+      "mood": "professional-energetic",
+      "industry": "education",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_pj7lmxkuac.png",
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": true,
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "ekushe-boi-mela-banglamed",
+      "title": "Ekushe Boi Mela - Banglamed",
+      "category": "video",
+      "description": "A promotional video created for Banglamed Publication's participation in Ekushe Boi Mela (February Book Fair), Bangladesh's largest literary event. The video showcases their publications and celebrates Bengali literature and culture with elegant motion graphics and smooth transitions.",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/Output - Banglamed Publication Updated.webm",
+      "tagline": "Celebrating Bengali Literature",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png",
+      "breakdowns": [
+        {
+          "id": "frames-breakdown",
+          "title": "Key Frames",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_ajkh4eixpf.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png"
+          ]
+        },
+        {
+          "id": "flow-breakdown",
+          "title": "Animation Flow",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_akpclnfw1m.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_lf3oi0uufb.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_przkgjpxx2.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_ursdr2jzie.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "adobe-after-effects-2021",
+        "move-anchor-point-4",
+        "textyle-studio",
+        "gradient8",
+        "aescripts-flow",
+        "adobe-illustrator-cc-2021"
+      ],
+      "fontIds": [
+        "poppins"
+      ],
+      "tags": [
+        "book-fair",
+        "ekushe-boi-mela",
+        "banglamed-publication",
+        "literary",
+        "cultural"
+      ],
+      "keywords": [
+        "Ekushe Boi Mela",
+        "Book Fair",
+        "Banglamed Publication",
+        "Bengali literature",
+        "February book fair",
+        "publishing",
+        "cultural event"
+      ],
+      "dominantColors": [
+        "#d32f2f",
+        "#ffffff",
+        "#212121"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png"
+      ],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 71,
+        "aspectRatio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2021"
+      },
+      "translations": {},
+      "client": "Banglamed Publication",
+      "year": 2026,
+      "license": "all-rights-reserved",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": true,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": "2026-12-07",
+      "sourceUrl": "https://www.facebook.com/reel/1605646930766940",
+      "altText": "Promotional video for Banglamed Publication at Ekushe Boi Mela featuring book displays and cultural celebration",
+      "metaDescription": "Professional promotional video for Banglamed Publication's participation in Ekushe Boi Mela 2026, celebrating Bengali literature and publishing excellence.",
+      "subcategory": "promotional",
+      "style": "elegant-cultural",
+      "mood": "celebratory-professional",
+      "industry": "publishing",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png",
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": true,
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "genesis-victory-offer-campaign",
+      "title": "Genesis Victory Offer Campaign",
+      "category": "motion_graphics",
+      "description": "Motion graphic animation for advertising on 16th december 2026",
+      "intro": null,
+      "tagline": null,
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_qmslokqs3z.png",
+      "breakdowns": [
+        {
+          "id": "",
+          "title": "Process",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_0mcldu3iju.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_6x0lijknu1.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_aszq1jq4h5.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_gws9ljky70.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_n6v5vm0qx1.gif",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_ocwujp4rpr.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_zalb2doghx.png"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Frames",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_9cxc1vzjxt.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_19bsbni8i4.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_kclqmxup2k.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_l8wvdj9sky.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_nvzcfrsl9k.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_pdkxakmoif.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_qmslokqs3z.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_qxdtbt1qn1.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_r6o8t1a2zj.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_watv7fd3zk.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "adobe-after-effects-2021",
+        "adobe-illustrator-cc-2021",
+        "aescripts-flow",
+        "gradient8",
+        "textyle-studio",
+        "move-anchor-point-4",
+        "videocopilot-fx-console"
+      ],
+      "fontIds": [
+        "poppins"
+      ],
+      "tags": [],
+      "keywords": [],
+      "dominantColors": [],
+      "previewImages": [],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 30,
+        "aspectRatio": "4:5"
+      },
+      "translations": {},
+      "client": null,
+      "year": 2026,
+      "license": "",
+      "licenseUrl": null,
+      "commercialUseAllowed": true,
+      "attributionRequired": false,
+      "redistributionAllowed": true,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": null,
+      "sourceUrl": null,
+      "altText": null,
+      "metaDescription": null,
+      "subcategory": "",
+      "style": "",
+      "mood": "",
+      "industry": "",
+      "ogImage": null,
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": true,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": true,
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
+    }
+  ]
+}
