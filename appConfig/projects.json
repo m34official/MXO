@@ -4,7 +4,7 @@
       "id": "stock-1x1-flayer-bg-x2",
       "title": "Stock 1x1 Flayer BG X2",
       "category": "flyer",
-      "description": "I have developed a diverse portfolio of background design assets for both corporate and personal projects, including this featured piece.",
+      "description": "A versatile set of abstract geometric background designs created for corporate and personal branding. Features clean vector shapes with a modern blue gradient aesthetic, optimized for Instagram posts and digital flyers.",
       "intro": null,
       "tagline": "D for D",
       "youtubeId": null,
@@ -20,10 +20,25 @@
         "illustrator",
         "vector",
         "shape",
-        "blue"
+        "blue",
+        "geometric",
+        "corporate",
+        "instagram-post"
       ],
-      "keywords": [],
-      "dominantColors": [],
+      "keywords": [
+        "vector background",
+        "blue geometric design",
+        "corporate flyer template",
+        "abstract shape art",
+        "Instagram post background",
+        "Adobe Illustrator asset"
+      ],
+      "dominantColors": [
+        "#1E3A8A",
+        "#3B82F6",
+        "#93C5FD",
+        "#FFFFFF"
+      ],
       "previewImages": [],
       "variants": [],
       "faq": [],
@@ -55,15 +70,15 @@
       "visibility": "public",
       "featured": true,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2026-10-25",
       "sourceUrl": null,
-      "altText": null,
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
-      "ogImage": null,
+      "altText": "Abstract blue geometric vector background design for corporate flyers and Instagram posts",
+      "metaDescription": "Free CC0 licensed vector background set featuring modern blue geometric shapes. Perfect for corporate branding, Instagram posts, and digital flyers. Created in Adobe Illustrator 2026.",
+      "subcategory": "background-design",
+      "style": "modern-minimal-geometric",
+      "mood": "professional-clean",
+      "industry": "corporate-branding",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/stock-1x1-flayer-bg-x2-stoc/stock_1x1_flayer_bg_x2.webp",
       "livePreviewUrl": null,
       "embedSnippet": null,
       "isFree": true,
@@ -81,28 +96,65 @@
     },
     {
       "id": "comic-cosmic-assignment-package",
-      "title": "Comic cosmic assignment Package",
+      "title": "Comic Cosmic Assignment Package",
       "category": "motion_graphics",
-      "description": "",
+      "description": "A surreal cosmic-themed motion graphics package featuring dreamy jelly textures, melting fire effects, and universe-inspired visuals. Created as a creative assignment showcasing advanced compositing and 3D presentation techniques with vibrant color grading.",
       "intro": "https://github.com/MerajXo/MXO/raw/refs/heads/main/assets/projects/comic-cosmic-assignment-comi/T%20n%20C%203D%20Presentation%20.mp4",
-      "tagline": null,
+      "tagline": "Surreal Dreams in Motion",
       "youtubeId": null,
       "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/portfolio34_c_fuad_badhon.jpg",
-      "breakdowns": [],
+      "breakdowns": [
+        {
+          "id": "cosmic-breakdown",
+          "title": "Cosmic Visual Breakdown",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_jelly.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_melting_fire.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_universe.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/ploteriin_for_fuad_badhon.jpg",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/magazine_portfolio21.jpg"
+          ]
+        }
+      ],
       "effectIds": [
         "cc-light-sweep-position-fixed"
       ],
       "softwareIds": [
         "gradient8",
-        "aescripts-flow"
+        "aescripts-flow",
+        "adobe-after-effects-2021",
+        "adobe-photoshop-2021"
       ],
       "fontIds": [
         "broadway",
         "poppins"
       ],
-      "tags": [],
-      "keywords": [],
-      "dominantColors": [],
+      "tags": [
+        "surreal",
+        "cosmic",
+        "3d-presentation",
+        "jelly-texture",
+        "melting-fire",
+        "universe",
+        "creative-assignment",
+        "compositing"
+      ],
+      "keywords": [
+        "surreal motion graphics",
+        "cosmic visual effects",
+        "jelly texture animation",
+        "melting fire effect",
+        "3D presentation design",
+        "creative assignment portfolio",
+        "After Effects compositing"
+      ],
+      "dominantColors": [
+        "#1A0B2E",
+        "#FF6B35",
+        "#00F5D4",
+        "#7B2CBF",
+        "#FFD700"
+      ],
       "previewImages": [
         "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_jelly.jpg",
         "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/surreal_dream_melting_fire.jpg",
@@ -114,12 +166,18 @@
       "faq": [],
       "files": [
         {
-          "name": "SawX Comic Design",
+          "name": "SawX Comic Design Source",
           "url": "https://drive.google.com/uc?export=download&id=1EX5jw75JWpsNhVMFmax4MBOoNwQRECQm",
-          "kind": "source"
+          "kind": "source",
+          "format": ".zip"
         }
       ],
-      "spec": {},
+      "spec": {
+        "durationSec": 60,
+        "aspectRatio": "16:9",
+        "resolution": "1920x1080",
+        "fps": 30
+      },
       "translations": {},
       "client": "Fuad Badhon",
       "year": 2024,
@@ -132,14 +190,14 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2024-11-10",
       "sourceUrl": null,
-      "altText": null,
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
+      "altText": "Surreal cosmic motion graphics package featuring jelly textures, melting fire effects, and universe-inspired 3D presentation visuals",
+      "metaDescription": "Creative cosmic-themed motion graphics assignment showcasing surreal jelly textures, melting fire VFX, and universe visuals. Created with After Effects and Photoshop for Fuad Badhon.",
+      "subcategory": "experimental",
+      "style": "surreal-cosmic",
+      "mood": "dreamy-vibrant-mysterious",
+      "industry": "creative-arts",
       "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/comic-cosmic-assignment-comi/sawx_magazine_cover.jpg",
       "livePreviewUrl": null,
       "embedSnippet": null,
@@ -160,42 +218,66 @@
       "id": "shajshiri-promo-1",
       "title": "ShajShiri Promo-1",
       "category": "video",
-      "description": "",
+      "description": "A bold red-themed promotional video for ShajShiri, a Dhaka-based handloom saree brand. Features dynamic transitions, fabric close-ups, and elegant typography showcasing their premium textile collection with a striking crimson color palette.",
       "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.mp4",
-      "tagline": null,
+      "tagline": "Tradition Woven in Crimson",
       "youtubeId": null,
       "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.webp",
       "breakdowns": [],
       "effectIds": [],
       "softwareIds": [
-        "adobe-after-effects-2026"
+        "adobe-after-effects-2026",
+        "adobe-media-encoder-2025"
       ],
       "fontIds": [
         "montserrat",
         "poppins"
       ],
-      "tags": [],
-      "keywords": [],
-      "dominantColors": [],
+      "tags": [
+        "saree",
+        "fashion-reel",
+        "brand-promo",
+        "vertical-video",
+        "handloom",
+        "textile",
+        "red-theme",
+        "bangladeshi-brand"
+      ],
+      "keywords": [
+        "ShajShiri promo",
+        "saree brand video",
+        "handloom fashion reel",
+        "Bangladeshi textile ad",
+        "red themed fashion video",
+        "vertical promo editing",
+        "After Effects fashion"
+      ],
+      "dominantColors": [
+        "#B91C1C",
+        "#FFFFFF",
+        "#1F2937",
+        "#FCA5A5"
+      ],
       "previewImages": [
         "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.webp",
         "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 002.webp"
       ],
       "variants": [],
       "faq": [],
-      "files": [
-        {
-          "name": "",
-          "url": "",
-          "kind": "asset"
-        }
-      ],
+      "files": [],
       "spec": {
         "durationSec": 30,
         "aspectRatio": "9:16",
-        "editingSoftware": "aem"
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2026"
       },
-      "translations": {},
+      "translations": {
+        "bn": {
+          "title": "শাজশিরি প্রোমো-১",
+          "description": "ঢাকাভিত্তিক হ্যান্ডলুম শাড়ি ব্র্যান্ড শাজশিরির জন্য লাল থিমের প্রোমোশনাল ভিডিও — প্রিমিয়াম টেক্সটাইল কালেকশনের ডায়নামিক ট্রানজিশন ও এলিগেন্ট টাইপোগ্রাফি সহ।"
+        }
+      },
       "client": "ShajShiri",
       "year": 2025,
       "license": "cc_by_nc",
@@ -207,16 +289,16 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2025-11-15",
       "sourceUrl": null,
-      "altText": null,
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
-      "ogImage": null,
-      "livePreviewUrl": null,
+      "altText": "Bold red-themed promotional video for ShajShiri handloom saree brand featuring fabric close-ups and elegant typography",
+      "metaDescription": "ShajShiri Promo-1 — A striking red-themed 30-second vertical video for the Dhaka-based handloom saree brand. Features dynamic transitions and premium textile showcase edited in After Effects 2026.",
+      "subcategory": "reels",
+      "style": "bold-elegant-fashion",
+      "mood": "confident-traditional-premium",
+      "industry": "fashion & apparel",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.webp",
+      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri Red.mp4",
       "embedSnippet": null,
       "isFree": false,
       "price": null,
@@ -233,11 +315,11 @@
     },
     {
       "id": "rayns-computer-advertising-flayer",
-      "title": "Rayns Computer Advertising flayer",
+      "title": "Rayns Computer Advertising Flyer",
       "category": "flyer",
-      "description": "",
+      "description": "A comprehensive set of advertising flyers for Rayns Computer, showcasing gaming PC builds, student packages, and office combos. Features bold typography, product photography integration, and vibrant color schemes tailored for social media and print marketing.",
       "intro": null,
-      "tagline": null,
+      "tagline": "Power Your Performance",
       "youtubeId": null,
       "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_Gaming_PC_45K_Build.webp",
       "breakdowns": [],
@@ -249,9 +331,31 @@
         "poppins",
         "montserrat"
       ],
-      "tags": [],
-      "keywords": [],
-      "dominantColors": [],
+      "tags": [
+        "gaming-pc",
+        "computer-store",
+        "advertising",
+        "flyer-design",
+        "tech-retail",
+        "student-package",
+        "social-media-ad"
+      ],
+      "keywords": [
+        "gaming PC flyer",
+        "computer store advertisement",
+        "tech retail marketing",
+        "student PC package design",
+        "social media tech ad",
+        "Adobe Illustrator flyer",
+        "PC build promotion"
+      ],
+      "dominantColors": [
+        "#FF6B00",
+        "#1A1A2E",
+        "#FFFFFF",
+        "#00D4FF",
+        "#FFD700"
+      ],
       "previewImages": [
         "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_17K_Build_With_GPU.webp",
         "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_Student_Pack_24K_Build.webp",
@@ -264,12 +368,9 @@
       "files": [],
       "spec": {
         "format": "instagram_post",
+        "colorMode": "RGB",
         "printDpi": 300,
-        "artboardCount": 1,
-        "fontIds": [
-          "poppins",
-          "montserrat"
-        ]
+        "artboardCount": 1
       },
       "translations": {},
       "client": "Rayns Computer",
@@ -283,15 +384,15 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2025-11-15",
       "sourceUrl": null,
-      "altText": null,
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
-      "ogImage": null,
+      "altText": "Advertising flyer set for Rayns Computer featuring gaming PC builds, student packages, and office combos with bold typography",
+      "metaDescription": "Professional advertising flyer designs for Rayns Computer showcasing gaming PCs, student packages, and office combos. Created in Adobe Illustrator 2026 with vibrant tech-focused aesthetics.",
+      "subcategory": "product-advertising",
+      "style": "bold-tech-commercial",
+      "mood": "energetic-modern-gaming",
+      "industry": "technology-retail",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Rayns-Computer/RAYNS_COMPUTER_Gaming_PC_45K_Build.webp",
       "livePreviewUrl": null,
       "embedSnippet": null,
       "isFree": false,
@@ -311,15 +412,15 @@
       "id": "sony-plus-boishakh-advertising",
       "title": "Sony Plus Boishakh Advertising",
       "category": "motion_graphics",
-      "description": "",
+      "description": "A festive Pohela Boishakh (Bengali New Year) motion graphics campaign for Sony Plus electronics. Celebrates Bengali culture with traditional motifs, vibrant colors, and smooth animated transitions promoting TV products during the new year season.",
       "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.mp4",
-      "tagline": null,
+      "tagline": "নতুন বছর, নতুন অভিজ্ঞতা",
       "youtubeId": null,
       "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.webp",
       "breakdowns": [
         {
-          "id": "",
-          "title": "Workflow",
+          "id": "workflow-breakdown",
+          "title": "Animation Workflow",
           "images": [
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025_BTE1.webp",
             "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025_BTE2.webp",
@@ -341,18 +442,47 @@
         "montserrat",
         "poppins"
       ],
-      "tags": [],
-      "keywords": [],
-      "dominantColors": [],
+      "tags": [
+        "pohela-boishakh",
+        "bengali-new-year",
+        "electronics-ad",
+        "cultural-campaign",
+        "sony-plus",
+        "festive-motion",
+        "tv-advertising"
+      ],
+      "keywords": [
+        "Pohela Boishakh ad",
+        "Bengali New Year campaign",
+        "Sony Plus motion graphics",
+        "festive electronics ad",
+        "cultural celebration video",
+        "TV advertising Bangladesh",
+        "new year promotion"
+      ],
+      "dominantColors": [
+        "#DC2626",
+        "#FBBF24",
+        "#16A34A",
+        "#FFFFFF",
+        "#1E293B"
+      ],
       "previewImages": [],
       "variants": [],
       "faq": [],
       "files": [],
       "spec": {
         "durationSec": 30,
-        "aspectRatio": "1:1"
+        "aspectRatio": "1:1",
+        "resolution": "1080x1080",
+        "fps": 30
       },
-      "translations": {},
+      "translations": {
+        "bn": {
+          "title": "সনি প্লাস বৈশাখ বিজ্ঞাপন",
+          "description": "সনি প্লাস ইলেকট্রনিক্সের জন্য ঐতিহ্যবাহী পহেলা বৈশাখ মোশন গ্রাফিক্স ক্যাম্পেইন — বাংলা সংস্কৃতির উদযাপনে টিভি পণ্যের প্রচার।"
+        }
+      },
       "client": "Sony Plus",
       "year": 2026,
       "license": "cc_by_nc",
@@ -364,14 +494,14 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2026-04-14",
       "sourceUrl": null,
-      "altText": null,
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
+      "altText": "Festive Pohela Boishakh motion graphics campaign for Sony Plus featuring traditional Bengali motifs and TV product promotions",
+      "metaDescription": "Sony Plus Pohela Boishakh 2025 Campaign — A vibrant 30-second square motion graphics ad celebrating Bengali New Year with traditional motifs and smooth animations promoting Sony TV products.",
+      "subcategory": "seasonal-campaign",
+      "style": "festive-cultural-commercial",
+      "mood": "celebratory-warm-festive",
+      "industry": "consumer-electronics",
       "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.webp",
       "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Sony Plus/Pohela_Boishakh_Campaign_2025.mp4",
       "embedSnippet": null,
@@ -392,7 +522,7 @@
       "id": "shajshiri-promo-2",
       "title": "ShajShiri Promo-2",
       "category": "video",
-      "description": "A 9:16 vertical Facebook Reel for ShajShiri, a Dhaka-based saree brand, showcasing a handwoven white pastel-check cotton saree with multicolored butis and a woven pallu. I edited the full promo — beat-synced model shots by the carved wooden door, fabric close-ups with zoom transitions, soft cross-dissolves between scenes, and a clean logo end-card with the brand URL.",
+      "description": "A 9:16 vertical Facebook Reel for ShajShiri, a Dhaka-based saree brand, showcasing a handwoven white pastel-check cotton saree with multicolored butis and a woven pallu. Edited with beat-synced model shots by carved wooden doors, fabric close-ups with zoom transitions, soft cross-dissolves, and a clean logo end-card.",
       "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.mp4",
       "tagline": "Everyday elegance, woven in color",
       "youtubeId": null,
@@ -449,7 +579,9 @@
       "spec": {
         "durationSec": 30,
         "aspectRatio": "9:16",
-        "editingSoftware": "aem"
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2026"
       },
       "translations": {
         "bn": {
@@ -468,7 +600,7 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2026-11-17",
       "sourceUrl": "https://www.facebook.com/reel/1845362322977184",
       "altText": "Model wearing a white pastel-check cotton saree with multicolored butis, posing in front of a carved wooden door; close-ups of the woven pallu and fringes; ends with the ShajShiri logo and website www.shajshiri.com.",
       "metaDescription": "ShajShiri Promo-2 — a 30-second 9:16 Facebook Reel for the ShajShiri saree brand (Dhaka), showcasing a handwoven pastel-check cotton saree. Edited in After Effects with beat-synced transitions and a branded end-card.",
@@ -477,7 +609,7 @@
       "mood": "soft, elegant, playful",
       "industry": "fashion & apparel",
       "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.webp",
-      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White.mp4",
+      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/Shaj-Shiri/ShajShiri White 001.mp4",
       "embedSnippet": "<iframe src=\"https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1845362322977184&show_text=false&width=320\" width=\"320\" height=\"560\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe>",
       "isFree": false,
       "price": null,
@@ -496,17 +628,20 @@
       "id": "maliha-parvin-mukta-optimum-book",
       "title": "Maliha Parvin Mukta - Optimum Book",
       "category": "video",
-      "description": "",
+      "description": "An educational promotional video for 'Optimum Obs & Gynae Question Solve' (3rd Edition) by Dr. Maliha Parvin Mukta, published by Banglamed Publication. Features green screen compositing, dynamic text animations, and book feature highlights targeting MS/FCPS exam candidates with updated 2026 question solutions.",
       "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta_Optimum Book.mp4",
       "tagline": "Gynaecology Question Solve",
       "youtubeId": null,
       "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_t.png",
       "breakdowns": [
         {
-          "id": "",
-          "title": "Flow",
+          "id": "flow-breakdown",
+          "title": "Animation Flow & Key Frames",
           "images": [
-            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_4.png"
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_4.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 1.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 2.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 3.png"
           ]
         }
       ],
@@ -527,29 +662,60 @@
         "oswald"
       ],
       "tags": [
-        "green screen",
-        "publication",
-        "education"
+        "green-screen",
+        "medical-education",
+        "book-promo",
+        "fcps-exam",
+        "ms-exam",
+        "gynaecology",
+        "banglamed-publication",
+        "educational-video"
       ],
-      "keywords": [],
-      "dominantColors": [],
-      "previewImages": [],
+      "keywords": [
+        "Optimum Obs Gynae book",
+        "Dr Maliha Parvin Mukta",
+        "FCPS question solve",
+        "MS exam preparation",
+        "gynaecology textbook promo",
+        "medical education video",
+        "Banglamed Publication",
+        "green screen compositing"
+      ],
+      "dominantColors": [
+        "#166534",
+        "#FFFFFF",
+        "#FCD34D",
+        "#1F2937",
+        "#DCFCE7"
+      ],
+      "previewImages": [
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 1.png",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 2.png",
+        "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta - Optimum Book - 3.png"
+      ],
       "variants": [],
       "faq": [],
       "files": [],
       "spec": {
         "durationSec": 119,
-        "resolution": "FHD 1920",
-        "editingSoftware": "aem",
+        "aspectRatio": "9:16",
+        "resolution": "1080x1920",
+        "fps": 30,
+        "editingSoftware": "Adobe After Effects 2021",
         "formats": [
           ".mp4"
         ],
         "audioTrackId": "track-809237"
       },
-      "translations": {},
+      "translations": {
+        "bn": {
+          "title": "মালিহা পারভীন মুক্তা - অপ্টিমাম বুক",
+          "description": "ডা. মালিহা পারভীন মুক্তার 'অপ্টিমাম অবস অ্যান্ড গাইনি কোয়েশ্চেন সলভ' (৩য় সংস্করণ) বইয়ের শিক্ষামূলক প্রচার ভিডিও — গ্রিন স্ক্রিন কম্পোজিটিং ও ডায়নামিক টেক্সট অ্যানিমেশন সহ এমএস/এফসিপিএস পরীক্ষার্থীদের জন্য।"
+        }
+      },
       "client": "Banglamed Publication",
       "year": 2025,
-      "license": "",
+      "license": "all-rights-reserved",
       "licenseUrl": null,
       "commercialUseAllowed": false,
       "attributionRequired": false,
@@ -558,17 +724,17 @@
       "visibility": "public",
       "featured": false,
       "version": "1.0.0",
-      "originalPublishDate": null,
+      "originalPublishDate": "2025-12-02",
       "sourceUrl": "https://www.facebook.com/reel/1499911498180519",
-      "altText": "📖 𝗢𝗽𝘁𝗶𝗺𝘂𝗺 𝐎𝐛𝐬 & 𝐆𝐲𝐧𝐚𝐞 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻 𝗦𝗼𝗹𝘃𝗲 (3rd Edition)\r\n✒️ Author: 𝘿𝙧. 𝙈𝙖𝙡𝙞𝙝𝙖 𝙋𝙖𝙧𝙫𝙞𝙣 𝙈𝙪𝙠𝙩𝙖\r\n📖 Published By: Banglamed Publication \r\n𝑬𝒙𝒄𝒍𝒖𝒔𝒊𝒗𝒆 𝑭𝒆𝒂𝒕𝒖𝒓𝒆𝒔:-\r\n1. MS last 17 years and FCPS last 17 years total 34 session question solve.\r\n2. Updated (January-2026) year question solve for both MS and FCPS Obstetrics & Gynecology.\r\n3. Chapter based question solve.\r\n4. Effective for revision in short time\r\n5. Effective for MS, FCPS, MCPS, Diploma final exam.\r\n6. Enriched with explanations and references.\r\n7. References are taken from recent edition of book and guideline.\r\n🏷️ Arias's High-risk pregnancy.\r\n🏷️ DC Dutta Gynaecology 9th Edition.\r\n🏷️ Current Obstetrics and Gynaecology.\r\n🏷️ OGSB guideline. Labour room protocol.\r\n🏷️ NICE guideline, RCOG guideline. TOG article.\r\n🛒অর্ডার করতে ভিজিট করুনঃ https://banglamed.net/view-details/623\r\n☑️বইটি আমাদের Bayanno MediMart বুকশপ থেকেও নিতে পারবেন।\r\n☎ যে কোন তথ্যের জন্য যোগাযোগ করুন: 01404-432517 নাম্বারে। (সকাল ১০টা থেকে রাত ০৮টা পর্যন্ত)",
-      "metaDescription": null,
-      "subcategory": "",
-      "style": "",
-      "mood": "",
-      "industry": "",
-      "ogImage": null,
-      "livePreviewUrl": null,
-      "embedSnippet": null,
+      "altText": "Educational promo video for Optimum Obs & Gynae Question Solve 3rd Edition by Dr. Maliha Parvin Mukta, featuring green screen compositing and book feature highlights for MS/FCPS candidates",
+      "metaDescription": "Promotional video for 'Optimum Obs & Gynae Question Solve' 3rd Edition by Dr. Maliha Parvin Mukta (Banglamed Publication). 119-second educational video with green screen VFX, targeting MS/FCPS Obstetrics & Gynecology exam candidates with updated 2026 solutions.",
+      "subcategory": "educational-promo",
+      "style": "informative-professional-medical",
+      "mood": "trustworthy-educational-authoritative",
+      "industry": "medical-education-publishing",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/maliha_parvin_mukta_optimum_book_t.png",
+      "livePreviewUrl": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/maliha-parvin-mukta-optimum-book-mali/Maliha Parvin Mukta_Optimum Book.mp4",
+      "embedSnippet": "<iframe src=\"https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1499911498180519&show_text=false&width=320\" width=\"320\" height=\"560\" style=\"border:none;overflow:hidden\" scrolling=\"no\" frameborder=\"0\" allowfullscreen=\"true\" allow=\"autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share\"></iframe>",
       "isFree": false,
       "price": null,
       "currency": "USD",
@@ -779,6 +945,7 @@
       ],
       "spec": {
         "durationSec": 71,
+        "aspectRatio": "9:16",
         "resolution": "1080x1920",
         "fps": 30,
         "editingSoftware": "Adobe After Effects 2021"
