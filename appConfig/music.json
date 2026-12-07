@@ -105,6 +105,25 @@
         "chill",
         "uppbeat"
       ]
+    },
+    {
+      "id": "track-255425",
+      "title": "Skybound",
+      "artist": "Light Prism",
+      "album": "",
+      "genre": "light prism skybound uppbeat",
+      "url": "https://cdn.uppbeat.io/audio-files/9583f26365524c1fd29556a9a901dcfe/07ce345f0b8c29f21f156ad47c78ad55/69884bc0e448c26c2340d886cee7d2ce/STREAMING-skybound-light-prism-main-version-47480-02-32.mp3",
+      "downloadUrl": "https://cdn.uppbeat.io/audio-files/9583f26365524c1fd29556a9a901dcfe/07ce345f0b8c29f21f156ad47c78ad55/69884bc0e448c26c2340d886cee7d2ce/STREAMING-skybound-light-prism-main-version-47480-02-32.mp3",
+      "artwork": "https://i.pinimg.com/736x/d5/bc/18/d5bc187059f0a721ae0122ae4f313469.jpg",
+      "license": "",
+      "licenseType": "royalty_free",
+      "sourceUrl": "https://uppbeat.io/music/tracks/light-prism/skybound",
+      "duration": 152,
+      "tags": [
+        "majestic beats",
+        "sports",
+        "uppbeat"
+      ]
     }
   ],
   "collections": []
