@@ -581,6 +581,95 @@
       "hideLicenseUsage": false,
       "createdAt": "2026-12-02",
       "updatedAt": "2026-12-02"
+    },
+    {
+      "id": "zoomers-series-banglamed-foundation",
+      "title": "Zoomers Series - Banglamed Foundation",
+      "category": "motion_graphics",
+      "description": "",
+      "intro": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/Zoomers Series - Banglamed - Last Of Us.webm",
+      "tagline": "Easy - Smart - Effective",
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/thumb.png",
+      "breakdowns": [
+        {
+          "id": "",
+          "title": "Frames",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_5doee7ylqo.gif",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_f5eump13og.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/afterfx_niq1bz9yrx.gif",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_1od78ghtz0.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_fnt6fyv4wp.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_pj7lmxkuac.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_vkcuapcfzp.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_wxhrtrybhg.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "gradient8",
+        "aescripts-flow",
+        "adobe-illustrator-cc-2021",
+        "adobe-after-effects-2021",
+        "saber-by-video-copilot",
+        "textyle-studio",
+        "move-anchor-point-4",
+        "videocopilot-fx-console"
+      ],
+      "fontIds": [
+        "poppins"
+      ],
+      "tags": [],
+      "keywords": [],
+      "dominantColors": [],
+      "previewImages": [],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 45,
+        "aspectRatio": "4:5",
+        "audioTrackId": "track-255425"
+      },
+      "translations": {},
+      "client": "Banglamed",
+      "year": 2026,
+      "license": "commercial",
+      "licenseUrl": null,
+      "commercialUseAllowed": true,
+      "attributionRequired": true,
+      "redistributionAllowed": true,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": null,
+      "sourceUrl": null,
+      "altText": null,
+      "metaDescription": null,
+      "subcategory": "",
+      "style": "",
+      "mood": "",
+      "industry": "",
+      "ogImage": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/zoomers-mbbs-series-eid-special-offer-zoom/potplayermini64_pj7lmxkuac.png",
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": false,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": true,
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
     }
   ]
 }
