@@ -971,6 +971,108 @@
       "hideLicenseUsage": true,
       "createdAt": "2026-12-07",
       "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "genesis-victory-offer-campaign",
+      "title": "Genesis Victory Offer Campaign",
+      "category": "motion_graphics",
+      "description": "Motion graphic animation for advertising on 16th december 2026",
+      "intro": null,
+      "tagline": null,
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_qmslokqs3z.png",
+      "breakdowns": [
+        {
+          "id": "",
+          "title": "Process",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_0mcldu3iju.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_6x0lijknu1.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_aszq1jq4h5.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_gws9ljky70.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_n6v5vm0qx1.gif",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_ocwujp4rpr.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/afterfx_zalb2doghx.png"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Frames",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_9cxc1vzjxt.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_19bsbni8i4.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_kclqmxup2k.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_l8wvdj9sky.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_nvzcfrsl9k.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_pdkxakmoif.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_qmslokqs3z.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_qxdtbt1qn1.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_r6o8t1a2zj.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/genesis-victory-offer-campaign-gene/potplayermini64_watv7fd3zk.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "adobe-after-effects-2021",
+        "adobe-illustrator-cc-2021",
+        "aescripts-flow",
+        "gradient8",
+        "textyle-studio",
+        "move-anchor-point-4",
+        "videocopilot-fx-console"
+      ],
+      "fontIds": [
+        "poppins"
+      ],
+      "tags": [],
+      "keywords": [],
+      "dominantColors": [],
+      "previewImages": [],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 30,
+        "aspectRatio": "4:5"
+      },
+      "translations": {},
+      "client": null,
+      "year": 2026,
+      "license": "",
+      "licenseUrl": null,
+      "commercialUseAllowed": true,
+      "attributionRequired": false,
+      "redistributionAllowed": true,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": null,
+      "sourceUrl": null,
+      "altText": null,
+      "metaDescription": null,
+      "subcategory": "",
+      "style": "",
+      "mood": "",
+      "industry": "",
+      "ogImage": null,
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": true,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": true,
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
     }
   ]
 }
