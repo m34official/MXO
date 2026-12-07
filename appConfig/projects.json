@@ -670,6 +670,96 @@
       "hideLicenseUsage": true,
       "createdAt": "2026-12-07",
       "updatedAt": "2026-12-07"
+    },
+    {
+      "id": "ekushe-boi-mela-banglamed",
+      "title": "Ekushe Boi Mela - Banglamed",
+      "category": "video",
+      "description": "",
+      "intro": null,
+      "tagline": null,
+      "youtubeId": null,
+      "thumbnail": "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png",
+      "breakdowns": [
+        {
+          "id": "",
+          "title": "Frames",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_ajkh4eixpf.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/potplayermini64_fy3pvhnqaw.png"
+          ]
+        },
+        {
+          "id": "",
+          "title": "Flow",
+          "images": [
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_akpclnfw1m.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_lf3oi0uufb.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_przkgjpxx2.png",
+            "https://raw.githubusercontent.com/m34official/MXO/main/assets/projects/ekushe-boi-mela-banglamed-ekus/afterfx_ursdr2jzie.png"
+          ]
+        }
+      ],
+      "effectIds": [
+        "cc-light-sweep-position-fixed"
+      ],
+      "softwareIds": [
+        "adobe-after-effects-2021",
+        "move-anchor-point-4",
+        "textyle-studio",
+        "gradient8",
+        "aescripts-flow",
+        "adobe-illustrator-cc-2021"
+      ],
+      "fontIds": [
+        "poppins"
+      ],
+      "tags": [],
+      "keywords": [],
+      "dominantColors": [],
+      "previewImages": [],
+      "variants": [],
+      "faq": [],
+      "files": [],
+      "spec": {
+        "durationSec": 71,
+        "editingSoftware": "aem"
+      },
+      "translations": {},
+      "client": "Banglamed Publication",
+      "year": 2026,
+      "license": "",
+      "licenseUrl": null,
+      "commercialUseAllowed": false,
+      "attributionRequired": true,
+      "redistributionAllowed": false,
+      "status": "published",
+      "visibility": "public",
+      "featured": false,
+      "version": "1.0.0",
+      "originalPublishDate": null,
+      "sourceUrl": "https://www.facebook.com/reel/1605646930766940",
+      "altText": null,
+      "metaDescription": null,
+      "subcategory": "",
+      "style": "",
+      "mood": "",
+      "industry": "",
+      "ogImage": null,
+      "livePreviewUrl": null,
+      "embedSnippet": null,
+      "isFree": true,
+      "price": null,
+      "currency": "USD",
+      "payWhatYouWant": false,
+      "payWhatYouWantMin": null,
+      "subscriptionTier": null,
+      "supportUrl": null,
+      "issueTrackerUrl": null,
+      "commentsEnabled": true,
+      "hideLicenseUsage": true,
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-07"
     }
   ]
 }
